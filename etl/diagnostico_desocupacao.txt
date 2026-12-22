@@ -1,0 +1,157 @@
+DIAGNÓSTICO DA TAXA DE DESOCUPAÇÃO — anos 2019-2023
+
+=== Tabela 6396 ===
+  nome: Taxas de desocupação e de subutilização da força de trabalho, na semana de referência, das pessoas de 14 anos ou mais de idade, por sexo
+  níveis territoriais: ['N1', 'N2', 'N6', 'N14', 'N7', 'N3']
+  periodicidade: {'frequencia': 'trimestral', 'inicio': 201201, 'fim': 202602}
+  variável: 4099 - Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade
+  classificação usada: 2[6794]
+  períodos listados por ano: 2019:4, 2020:4, 2021:4, 2022:4, 2023:4
+  UFs com valor numérico por período (de 27 UFs):
+    201901: 27
+    201902: 27
+    201903: 27
+    201904: 27
+    202001: 27
+    202002: 0
+    202003: 0
+    202004: 0
+    202101: 0
+    202102: 0
+    202103: 0
+    202104: 0
+    202201: 0
+    202202: 27
+    202203: 27
+    202204: 27
+    202301: 27
+    202302: 27
+    202303: 27
+    202304: 27
+  valores brutos de São Paulo:
+    201901: '13.6'
+    201902: '12.9'
+    201903: '12.2'
+    201904: '11.6'
+    202001: '12.3'
+    202002: '...'
+    202003: '...'
+    202004: '...'
+    202101: '...'
+    202102: '...'
+    202103: '...'
+    202104: '...'
+    202201: '...'
+    202202: '9.2'
+    202203: '8.7'
+    202204: '7.7'
+    202301: '8.5'
+    202302: '7.8'
+    202303: '7.2'
+    202304: '6.9'
+
+=== Tabela 4095 ===
+  nome: Pessoas de 14 anos ou mais de idade, total, na força de trabalho, ocupadas, desocupadas, fora da força de trabalho, em situação de informalidade e respectivas taxas e níveis, por nível de instrução
+  níveis territoriais: ['N1', 'N2', 'N6', 'N14', 'N7', 'N3']
+  periodicidade: {'frequencia': 'trimestral', 'inicio': 201201, 'fim': 202602}
+  variável: 4099 - Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade
+  classificação usada: 1568[120704]
+  períodos listados por ano: 2019:4, 2020:4, 2021:4, 2022:4, 2023:4
+  UFs com valor numérico por período (de 27 UFs):
+    201901: 27
+    201902: 27
+    201903: 27
+    201904: 27
+    202001: 27
+    202002: 0
+    202003: 0
+    202004: 0
+    202101: 0
+    202102: 0
+    202103: 0
+    202104: 0
+    202201: 0
+    202202: 27
+    202203: 27
+    202204: 27
+    202301: 27
+    202302: 27
+    202303: 27
+    202304: 27
+  valores brutos de São Paulo:
+    201901: '13.6'
+    201902: '12.9'
+    201903: '12.2'
+    201904: '11.6'
+    202001: '12.3'
+    202002: '...'
+    202003: '...'
+    202004: '...'
+    202101: '...'
+    202102: '...'
+    202103: '...'
+    202104: '...'
+    202201: '...'
+    202202: '9.2'
+    202203: '8.7'
+    202204: '7.7'
+    202301: '8.5'
+    202302: '7.8'
+    202303: '7.2'
+    202304: '6.9'
+
+=== Tabela 4099 ===
+  nome: Taxas de desocupação e de subutilização da força de trabalho, na semana de referência, das pessoas de 14 anos ou mais de idade
+  níveis territoriais: ['N1', 'N2', 'N6', 'N14', 'N7', 'N3']
+  periodicidade: {'frequencia': 'trimestral', 'inicio': 201201, 'fim': 202602}
+  variável: 4099 - Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade
+  classificação usada: (nenhuma)
+  períodos listados por ano: 2019:4, 2020:4, 2021:4, 2022:4, 2023:4
+  UFs com valor numérico por período (de 27 UFs):
+    201901: 27
+    201902: 27
+    201903: 27
+    201904: 27
+    202001: 27
+    202002: 27
+    202003: 27
+    202004: 27
+    202101: 27
+    202102: 27
+    202103: 27
+    202104: 27
+    202201: 27
+    202202: 27
+    202203: 27
+    202204: 27
+    202301: 27
+    202302: 27
+    202303: 27
+    202304: 27
+  valores brutos de São Paulo:
+    201901: '13.6'
+    201902: '12.9'
+    201903: '12.2'
+    201904: '11.6'
+    202001: '12.3'
+    202002: '13.9'
+    202003: '15.4'
+    202004: '14.8'
+    202101: '14.7'
+    202102: '14.6'
+    202103: '13.4'
+    202104: '11.2'
+    202201: '10.8'
+    202202: '9.2'
+    202203: '8.7'
+    202204: '7.7'
+    202301: '8.5'
+    202302: '7.8'
+    202303: '7.2'
+    202304: '6.9'
+
+=== Tabela 6381 ===
+  nome: Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade - Total, coeficiente de variação, variações em relação aos três trimestres móveis anteriores e ao mesmo trimestre móvel do ano anterior
+  níveis territoriais: ['N1']
+  periodicidade: {'frequencia': 'trimestral móvel', 'inicio': 201203, 'fim': 202608}
+  (sem nível UF)

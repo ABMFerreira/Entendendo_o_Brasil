@@ -1,0 +1,19 @@
+Arquivo: COFOG General Government.xlsx
+Anos: 2010-2024 | funções (grupos): 10 | subgrupos: 69
+Soma dos 10 grupos vs total: maior diferença relativa 0.00% (deve ser ~0)
+
+Governo geral em 2024 (% do PIB e R$ bilhões correntes):
+  TOTAL  Expenditure3/                                 45.79% PIB     5377.5 bi
+  01     General public services                       11.08% PIB     1301.6 bi
+  02     Defense                                        0.51% PIB       59.4 bi
+  03     Public order and safety                        2.95% PIB      347.0 bi
+  03.1   Police services                                1.07% PIB      126.2 bi
+  03.3   Law courts                                     1.55% PIB      181.5 bi
+  03.4   Prisons                                        0.23% PIB       27.5 bi
+  04     Economic affairs                               2.26% PIB      265.6 bi
+  05     Environmental protection                       0.56% PIB       65.3 bi
+  06     Housing and community amenities                1.36% PIB      159.7 bi
+  07     Health                                         5.03% PIB      591.0 bi
+  08     Recreation, culture and religion               0.40% PIB       47.2 bi
+  09     Education                                      5.10% PIB      599.2 bi
+  10     Social protection                             16.53% PIB     1941.6 bi

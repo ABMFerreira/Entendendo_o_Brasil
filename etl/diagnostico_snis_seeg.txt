@@ -1,0 +1,889 @@
+
+==============================================================================
+PARTE A — SNIS: basedosdados.br_mdr_snis.municipio_agua_esgoto
+==============================================================================
+
+  133 colunas em basedosdados.br_mdr_snis.municipio_agua_esgoto (linhas: 119256; tamanho: 0.08 GB)
+    ano                                           INTEGER    Ano
+    id_municipio                                  STRING     ID Município - IBGE 7 Dígitos
+    sigla_uf                                      STRING     Sigla da Unidade da Federação
+    populacao_atendida_agua                       INTEGER    AG001 - População total atendida com abastecimento de água
+    populacao_atentida_esgoto                     INTEGER    ES001 - População total atendida com esgotamento sanitário
+    populacao_urbana                              INTEGER    População urbana do município do ano de referência (Fonte: IBGE)
+    populacao_urbana_residente_agua               INTEGER    G06A - População urbana residente do(s) município(s) com abastecimento de água
+    populacao_urbana_atendida_agua                INTEGER    AG026 - População urbana atendida com abastecimento de água
+    populacao_urbana_atendida_agua_ibge           INTEGER    G12A - População total residente do(s) município(s) com abastecimento de água, segundo o IBGE
+    populacao_urbana_residente_esgoto             INTEGER    G06B - População urbana residente do(s) município(s) com esgotamento sanitário
+    populacao_urbana_atendida_esgoto              INTEGER    ES026 - População urbana atendida com esgotamento sanitário
+    populacao_urbana_residente_esgoto_ibge        INTEGER    G12B - População total residente do(s) município(s) com esgotamento sanitário, segundo o IBGE
+    extensao_rede_agua                            FLOAT      AG005 - Extensão da rede de água
+    extensao_rede_esgoto                          FLOAT      ES004 - Extensão da rede de esgotos
+    quantidade_sede_municipal_agua                INTEGER    GE008 - Quantidade de Sedes municipais atendidas com abastecimento de água
+    quantidade_sede_municipal_esgoto              INTEGER    GE009 - Quantidade de Sedes municipais atendidas com esgotamento sanitário
+    quantidade_localidade_agua                    INTEGER    GE010 - Quantidade de Localidades (excluídas as sedes) atendidas com abastecimento de água
+    quantidade_localidade_esgoto                  INTEGER    GE011 - Quantidade de Localidades (excluídas as sedes) atendidas com esgotamento sanitário
+    quantidade_ligacao_ativa_agua                 INTEGER    AG002 - Quantidade de ligações ativas de água
+    quantidade_ligacao_ativa_esgoto               INTEGER    ES002 - Quantidade de ligações ativas de esgotos
+    quantidade_ligacao_total_agua                 INTEGER    AG021 - Quantidade de ligações totais de água
+    quantidade_ligacao_total_esgoto               INTEGER    ES009 - Quantidade de ligações totais de esgotos
+    quantidade_economia_ativa_agua                INTEGER    AG003 - Quantidade de economias ativas de água
+    quantidade_economia_ativa_esgoto              INTEGER    ES003 - Quantidade de economias ativas de esgotos
+    quantidade_ligacao_micromedia_ativa_agua      INTEGER    AG004 - Quantidade de ligações ativas de água micromedidas
+    quantidade_economia_residencial_ativa_agua    INTEGER    AG013 - Quantidade de economias residenciais ativas de água
+    quantidade_economia_residencial_ativa_esgoto  INTEGER    ES008 - Quantidade de economias residenciais ativas de esgotos
+    quantidade_economia_micromedida_ativa_agua    INTEGER    AG014 - Quantidade de economias ativas de água micromedidas
+    quantidade_economia_residencial_micromedida_ativa_agua INTEGER    AG022 - Quantidade de economias residenciais ativas de água micromedidas
+    volume_agua_produzido                         FLOAT      AG006 - Volume de água produzido
+    volume_agua_tratada_eta                       FLOAT      AG007 - Volume de água tratada em ETAs
+    volume_agua_micromedido                       FLOAT      AG008 - Volume de água micromedido
+    volume_agua_consumido                         FLOAT      AG010 - Volume de água consumido
+    volume_agua_faturado                          FLOAT      AG011 - Volume de água faturado
+    volume_agua_macromedido                       FLOAT      AG012 - Volume de água macromedido
+    volume_agua_tratada_desinfeccao               FLOAT      AG015 - Volume de água tratada por simples desinfecção
+    volume_agua_bruta_exportado                   FLOAT      AG017 - Volume de água bruta exportado
+    volume_agua_tratada_importado                 FLOAT      AG018 - Volume de água tratada importado
+    volume_agua_tratada_exportado                 FLOAT      AG019 - Volume de água tratada exportado
+    volume_agua_micromedido_economia_ativa        FLOAT      AG020 - Volume micromedido nas economias residenciais ativas de água
+    volume_servico_agua                           FLOAT      AG024 - Volume de serviço
+    volume_agua_fluoretada                        FLOAT      AG027 - Volume de água fluoretada
+    consumo_eletrico_sistemas_agua                FLOAT      AG028 - Consumo total de energia elétrica nos sistemas de água
+    volume_esgoto_coletado                        FLOAT      ES005 - Volume de esgotos coletado
+    volume_esgoto_tratado                         FLOAT      ES006 - Volume de esgotos tratado
+    volume_esgoto_faturado                        FLOAT      ES007 - Volume de esgotos faturado
+    volume_esgoto_bruto_exportado                 FLOAT      ES012 - Volume de esgoto bruto exportado
+    volume_esgoto_bruto_importado                 FLOAT      ES013 - Volume de esgotos bruto importado
+    volume_esgoto_importado                       FLOAT      ES014 - Volume de esgoto importado tratado nas instalações do importador
+    volume_esgoto_bruto_exportado_tratamento_importador FLOAT      ES015 - Volume de esgoto bruto exportado tratado nas instalações do importador
+    consumo_eletrico_sistemas_esgoto              FLOAT      ES028 - Consumo total de energia elétrica nos sistemas de esgotos
+    indice_agua_ligacao                           FLOAT      IN001_AE - Densidade de economias de água por ligação
+    indice_hidrometracao                          FLOAT      IN009_AE - Índice de hidrometração
+    indice_macromedicao_volume_disponibilizado    FLOAT      IN010_AE - Índice de micromedição relativo ao volume disponibilizado
+    indice_macromedicao                           FLOAT      IN011_AE - Índice de macromedição
+    indice_perda_faturamento                      FLOAT      IN013_AE - Índice de perdas faturamento
+    indice_micromedido_economia                   FLOAT      IN014_AE - Consumo micromedido por economia
+    indice_coleta_esgoto                          FLOAT      IN015_AE - Índice de coleta de esgoto
+    indice_tratamento_esgoto                      FLOAT      IN016_AE - Índice de tratamento de esgoto
+    indice_consumo_agua_faturado                  FLOAT      IN017_AE - Consumo de água faturado por economia
+    indice_extensao_agua_ligacao                  FLOAT      IN020_AE - Extensão da rede de água por ligação
+    indice_extensao_esgoto_ligacao                FLOAT      IN021_AE - Extensão da rede de esgoto por ligação
+    indice_consumo_agua_per_capita                FLOAT      IN022_AE - Consumo médio per capita de água
+    indice_atendimento_urbano_agua                FLOAT      IN023_AE - Índice de atendimento urbano de água
+    indice_atendimento_agua_esgoto                FLOAT      IN024_AE - Índice de atendimento urbano de esgoto referido aos municípios atendidos com água
+    indice_volume_agua_economia                   FLOAT      IN025_AE - Volume de água disponibilizado por economia
+    indice_faturamento_agua                       FLOAT      IN028_AE - Índice de faturamento de água
+    indice_participacao_economia_agua             FLOAT      IN043_AE - Participação das economias residenciais de água no total das economias de água
+    indice_micromedicao_relativo_agua             FLOAT      IN044_AE - Índice de micromedição relativo ao consumo
+    indice_esgotamento_agua_consumida             FLOAT      IN046_AE - Índice de esgoto tratado referido à água consumida
+    indice_atendimento_esgoto_esgoto              FLOAT      IN047_AE - Índice de atendimento urbano de esgoto referido aos municípios atendidos com esgoto
+    indice_perda_distribuicao_agua                FLOAT      IN049_AE - Índice de perdas na distribuição
+    indice_perda_linear_agua                      FLOAT      IN050_AE - Índice bruto de perdas lineares
+    indice_perda_ligacao_agua                     FLOAT      IN051_AE - Índice de perdas por ligação
+    indice_consumo_agua                           FLOAT      IN052_AE - Índice de consumo de água
+    indice_consumo_medio_agua                     FLOAT      IN053_AE - Consumo médio de água por economia
+    indice_atendimento_total_agua                 FLOAT      IN055_AE - Índice de atendimento total de água
+    indice_atendimento_esgoto_agua                FLOAT      IN056_AE - Índice de atendimento total de esgoto referido aos municípios atendidos com água
+    indice_fluoretacao_agua                       FLOAT      IN057_AE - Índice de fluoretação de água
+    indice_consumo_energia_agua                   FLOAT      IN058_AE - Índice de consumo de energia elétrica em sistemas de abastecimento de água
+    indice_consumo_energia_esgoto                 FLOAT      IN059_AE - Índice de consumo de energia elétrica em sistemas de esgotamento sanitário 
+    receita_operacional_direta                    FLOAT      FN001 - Receita operacional direta total
+    receita_operacional_direta_agua               FLOAT      FN002 - Receita operacional direta de água
+    receita_operacional_direta_esgoto             FLOAT      FN003 - Receita operacional direta de esgoto
+    receita_operacional_indireta                  FLOAT      FN004 - Receita operacional indireta
+    receita_operacional_direta_agua_exportada     FLOAT      FN007 - Receita operacional direta de água exportada (bruta ou tratada)
+    receita_operacional                           FLOAT      FN005 - Receita operacional total (direta + indireta)
+    receita_operacional_direta_esgoto_importado   FLOAT      FN038 - Receita operacional direta - esgoto bruto importado
+    arrecadacao_total                             FLOAT      FN006 - Arrecadação total
+    credito_areceber                              FLOAT      FN008 - Créditos de contas a receber
+    despesa_pessoal                               FLOAT      FN010 - Despesa com pessoal próprio
+    quantidade_empregado                          INTEGER    FN026 - Quantidade total de empregados próprios
+    despesa_produto_quimico                       FLOAT      FN011 - Despesa com produtos químicos
+    despesa_energia                               FLOAT      FN013 - Despesa com energia elétrica
+    despesa_servico_terceiro                      FLOAT      FN014 - Despesa com serviços de terceiros
+    despesa_exploracao                            FLOAT      FN015 - Despesas de Exploração (DEX)
+    despesas_juros_divida                         FLOAT      FN016 - Despesas com juros e encargos do serviço da dívida
+    despesa_total_servico                         FLOAT      FN017 - Despesas totais com os serviços (DTS)
+    despesa_ativo                                 FLOAT      FN019 - Despesas com depreciação, amortização do ativo diferido e provisão para devedores duvidosos
+    despesa_agua_importada                        FLOAT      FN020 - Despesa com água importada (bruta ou tratada)
+    despesa_fiscal                                FLOAT      FN021 - Despesas fiscais ou tributárias computadas na DEX
+    despesa_fiscal_nao_computada                  FLOAT      FN022 - Despesas fiscais ou tributárias não computadas na DEX
+    despesa_exploracao_outro                      FLOAT      FN027 - Outras despesas de exploração
+    despesa_servico_outro                         FLOAT      FN028 - Outras despesas com os serviços
+    despesa_amortizacao_divida                    FLOAT      FN034 - Despesas com amortizações do serviço da dívida
+    despesas_juros_divida_excecao                 FLOAT      FN035 - Despesas com juros e encargos do serviço da dívida, exceto variações monetária e cambial
+    despesa_divida_variacao                       FLOAT      FN036 - Despesa com variações monetárias e cambiais das dívidas
+    despesa_divida_total                          FLOAT      FN037 - Despesas totais com o serviço da dívida
+    despesa_esgoto_exportado                      FLOAT      FN039 - Despesa com esgoto exportado
+    despesa_capitalizavel_municipio               FLOAT      FN041 - Despesas capitalizáveis realizadas pelo(s) município(s)
+    despesa_capitalizavel_estado                  FLOAT      FN051 - Despesas capitalizáveis realizadas pelo estado
+    despesa_capitalizavel_prestador               FLOAT      FN018 - Despesas capitalizáveis realizadas pelo prestador de serviços
+    investimento_agua_prestador                   FLOAT      FN023 - Investimento realizado em abastecimento de água pelo prestador de serviços
+    investimento_esgoto_prestador                 FLOAT      FN024 - Investimento realizado em esgotamento sanitário pelo prestador de serviços
+    investimento_outro_prestador                  FLOAT      FN025 - Outros investimentos realizados pelo prestador de serviços
+    investimento_recurso_proprio_prestador        FLOAT      FN030 - Investimento com recursos próprios realizado pelo prestador de serviços.
+    investimento_recurso_oneroso_prestador        FLOAT      FN031 - Investimento com recursos onerosos realizado pelo prestador de serviços.
+    investimento_recurso_nao_oneroso_prestador    FLOAT      FN032 - Investimento com recursos não onerosos realizado pelo prestador de serviços.
+    investimento_total_prestador                  FLOAT      FN033 - Investimentos totais realizados pelo prestador de serviços
+    investimento_agua_municipio                   FLOAT      FN042 - Investimento realizado em abastecimento de água pelo(s) município(s)
+    investimento_esgoto_municipio                 FLOAT      FN043 - Investimento realizado em esgotamento sanitário pelo(s) município(s)
+    investimento_outro_municipio                  FLOAT      FN044 - Outros investimentos realizados pelo(s) município(s)
+    investimento_recurso_proprio_municipio        FLOAT      FN045 - Investimento com recursos próprios realizado pelo(s) município(s)
+    investimento_recurso_oneroso_municipio        FLOAT      FN046 - Investimento com recursos onerosos realizado pelo(s) município(s)
+    investimento_recurso_nao_oneroso_municipio    FLOAT      FN047 - Investimento com recursos não onerosos realizado pelo(s) município(s)
+    investimento_total_municipio                  FLOAT      FN048 - Investimentos totais realizados pelo(s) município(s)
+    investimento_agua_estado                      FLOAT      FN052 - Investimento realizado em abastecimento de água pelo estado
+    investimento_esgoto_estado                    FLOAT      FN053 - Investimento realizado em esgotamento sanitário pelo estado
+    investimento_outro_estado                     FLOAT      FN054 - Outros investimentos realizados pelo estado
+    investimento_recurso_proprio_estado           FLOAT      FN055 - Investimento com recursos próprios realizado pelo estado
+    investimento_recurso_oneroso_estado           FLOAT      FN056 - Investimento com recursos onerosos realizado pelo estado
+    investimento_recurso_nao_oneroso_estado       FLOAT      FN057 - Investimento com recursos não onerosos realizado pelo estado
+    investimento_total_estado                     FLOAT      FN058 - Investimentos totais realizados pelo estado
+
+  Outras tabelas do dataset br_mdr_snis:
+    municipio_agua_esgoto
+    prestador_agua_esgoto
+
+  Linhas e municípios distintos por ano (mais linhas que municípios = duplicidade):
+ ano  linhas  municipios  duplicadas
+1995      54          54           0
+1996     260         260           0
+1997     413         413           0
+1998    3916        3916           0
+1999    4080        4080           0
+2000    4054        4054           0
+2001    4139        4139           0
+2002    4148        4148           0
+2003    4188        4188           0
+2004    4245        4245           0
+2005    4320        4320           0
+2006    4516        4516           0
+2007    4544        4544           0
+2008    4610        4610           0
+2009    4826        4826           0
+2010    4950        4950           0
+2011    4956        4956           0
+2012    5086        5086           0
+2013    5050        5050           0
+2014    5141        5141           0
+2015    5093        5093           0
+2016    5161        5161           0
+2017    5117        5117           0
+2018    5136        5136           0
+2019    5177        5177           0
+2020    5338        5338           0
+2021    5313        5313           0
+2022    5425        5425           0
+
+  Amostra (colunas de índice e população) — municípios: Rio Branco (AC), São Paulo (SP), Maceió (AL)
+
+  --- Rio Branco (AC) / 2019 ---
+    populacao_atendida_agua                       221012
+    populacao_atentida_esgoto                     88199
+    populacao_urbana                              373994
+    populacao_urbana_residente_agua               373994
+    populacao_urbana_atendida_agua                220388
+    populacao_urbana_atendida_agua_ibge           407319
+    populacao_urbana_residente_esgoto             373994
+    populacao_urbana_atendida_esgoto              87950
+    populacao_urbana_residente_esgoto_ibge        407319
+    indice_agua_ligacao                           1.1
+    indice_hidrometracao                          47.79
+    indice_macromedicao_volume_disponibilizado    22.99
+    indice_macromedicao                           94.79
+    indice_perda_faturamento                      58.26
+    indice_micromedido_economia                   18.2
+    indice_coleta_esgoto                          33.8
+    indice_tratamento_esgoto                      100.0
+    indice_consumo_agua_faturado                  17.1
+    indice_extensao_agua_ligacao                  13.3
+    indice_extensao_esgoto_ligacao                9.62
+    indice_consumo_agua_per_capita                167.7
+    indice_atendimento_urbano_agua                58.9
+    indice_atendimento_agua_esgoto                23.52
+    indice_volume_agua_economia                   41.8
+    indice_faturamento_agua                       41.74
+    indice_participacao_economia_agua             94.43
+    indice_micromedicao_relativo_agua             55.09
+    indice_esgotamento_agua_consumida             33.8
+    indice_atendimento_esgoto_esgoto              23.52
+    indice_perda_distribuicao_agua                58.26
+    indice_perda_linear_agua                      44.07
+    indice_perda_ligacao_agua                     861.9
+    indice_consumo_agua                           41.74
+    indice_consumo_medio_agua                     17.1
+    indice_atendimento_total_agua                 54.26
+    indice_atendimento_esgoto_agua                21.65
+    indice_fluoretacao_agua                       0.0
+    indice_consumo_energia_agua                   0.88
+    indice_consumo_energia_esgoto                 nan
+
+  --- Rio Branco (AC) / 2021 ---
+    populacao_atendida_agua                       254714
+    populacao_atentida_esgoto                     95098
+    populacao_urbana                              385134
+    populacao_urbana_residente_agua               385134
+    populacao_urbana_atendida_agua                253994
+    populacao_urbana_atendida_agua_ibge           419452
+    populacao_urbana_residente_esgoto             385134
+    populacao_urbana_atendida_esgoto              87317
+    populacao_urbana_residente_esgoto_ibge        419452
+    indice_agua_ligacao                           1.18
+    indice_hidrometracao                          47.23
+    indice_macromedicao_volume_disponibilizado    14.37
+    indice_macromedicao                           100.0
+    indice_perda_faturamento                      70.72
+    indice_micromedido_economia                   17.1
+    indice_coleta_esgoto                          32.97
+    indice_tratamento_esgoto                      60.3
+    indice_consumo_agua_faturado                  16.8
+    indice_extensao_agua_ligacao                  13.0
+    indice_extensao_esgoto_ligacao                10.03
+    indice_consumo_agua_per_capita                166.9
+    indice_atendimento_urbano_agua                66.0
+    indice_atendimento_agua_esgoto                22.67
+    indice_volume_agua_economia                   58.7
+    indice_faturamento_agua                       29.28
+    indice_participacao_economia_agua             96.29
+    indice_micromedicao_relativo_agua             49.09
+    indice_esgotamento_agua_consumida             19.88
+    indice_atendimento_esgoto_esgoto              22.67
+    indice_perda_distribuicao_agua                70.72
+    indice_perda_linear_agua                      83.23
+    indice_perda_ligacao_agua                     1573.16
+    indice_consumo_agua                           29.28
+    indice_consumo_medio_agua                     16.8
+    indice_atendimento_total_agua                 60.73
+    indice_atendimento_esgoto_agua                22.67
+    indice_fluoretacao_agua                       0.0
+    indice_consumo_energia_agua                   0.6
+    indice_consumo_energia_esgoto                 0.15
+
+  --- Maceió (AL) / 2019 ---
+    populacao_atendida_agua                       913127
+    populacao_atentida_esgoto                     438512
+    populacao_urbana                              1018272
+    populacao_urbana_residente_agua               1018272
+    populacao_urbana_atendida_agua                913127
+    populacao_urbana_atendida_agua_ibge           1018948
+    populacao_urbana_residente_esgoto             1018272
+    populacao_urbana_atendida_esgoto              438512
+    populacao_urbana_residente_esgoto_ibge        1018948
+    indice_agua_ligacao                           1.42
+    indice_hidrometracao                          83.59
+    indice_macromedicao_volume_disponibilizado    42.57
+    indice_macromedicao                           39.81
+    indice_perda_faturamento                      52.84
+    indice_micromedido_economia                   12.8
+    indice_coleta_esgoto                          39.71
+    indice_tratamento_esgoto                      100.0
+    indice_consumo_agua_faturado                  12.4
+    indice_extensao_agua_ligacao                  7.2
+    indice_extensao_esgoto_ligacao                6.09
+    indice_consumo_agua_per_capita                101.4
+    indice_atendimento_urbano_agua                89.7
+    indice_atendimento_agua_esgoto                43.06
+    indice_volume_agua_economia                   26.8
+    indice_faturamento_agua                       47.16
+    indice_participacao_economia_agua             92.24
+    indice_micromedicao_relativo_agua             87.41
+    indice_esgotamento_agua_consumida             39.71
+    indice_atendimento_esgoto_esgoto              43.06
+    indice_perda_distribuicao_agua                51.19
+    indice_perda_linear_agua                      59.28
+    indice_perda_ligacao_agua                     629.29
+    indice_consumo_agua                           48.81
+    indice_consumo_medio_agua                     12.8
+    indice_atendimento_total_agua                 89.61
+    indice_atendimento_esgoto_agua                43.04
+    indice_fluoretacao_agua                       0.0
+    indice_consumo_energia_agua                   0.65
+    indice_consumo_energia_esgoto                 0.33
+
+  --- Maceió (AL) / 2021 ---
+    populacao_atendida_agua                       895712
+    populacao_atentida_esgoto                     244765
+    populacao_urbana                              1030912
+    populacao_urbana_residente_agua               1030912
+    populacao_urbana_atendida_agua                895712
+    populacao_urbana_atendida_agua_ibge           1031597
+    populacao_urbana_residente_esgoto             1030912
+    populacao_urbana_atendida_esgoto              244765
+    populacao_urbana_residente_esgoto_ibge        1031597
+    indice_agua_ligacao                           1.41
+    indice_hidrometracao                          82.82
+    indice_macromedicao_volume_disponibilizado    32.11
+    indice_macromedicao                           nan
+    indice_perda_faturamento                      38.97
+    indice_micromedido_economia                   9.5
+    indice_coleta_esgoto                          36.33
+    indice_tratamento_esgoto                      100.0
+    indice_consumo_agua_faturado                  10.8
+    indice_extensao_agua_ligacao                  6.4
+    indice_extensao_esgoto_ligacao                4.41
+    indice_consumo_agua_per_capita                91.5
+    indice_atendimento_urbano_agua                86.9
+    indice_atendimento_agua_esgoto                23.74
+    indice_volume_agua_economia                   25.8
+    indice_faturamento_agua                       61.03
+    indice_participacao_economia_agua             90.31
+    indice_micromedicao_relativo_agua             81.52
+    indice_esgotamento_agua_consumida             36.33
+    indice_atendimento_esgoto_esgoto              23.74
+    indice_perda_distribuicao_agua                41.07
+    indice_perda_linear_agua                      85.97
+    indice_perda_ligacao_agua                     713.65
+    indice_consumo_agua                           58.93
+    indice_consumo_medio_agua                     10.0
+    indice_atendimento_total_agua                 86.83
+    indice_atendimento_esgoto_agua                23.73
+    indice_fluoretacao_agua                       0.0
+    indice_consumo_energia_agua                   0.39
+    indice_consumo_energia_esgoto                 0.45
+
+  --- São Paulo (SP) / 2019 ---
+    populacao_atendida_agua                       12166259
+    populacao_atentida_esgoto                     11798698
+    populacao_urbana                              12141888
+    populacao_urbana_residente_agua               12141888
+    populacao_urbana_atendida_agua                12141888
+    populacao_urbana_atendida_agua_ibge           12252023
+    populacao_urbana_residente_esgoto             12141888
+    populacao_urbana_atendida_esgoto              11777631
+    populacao_urbana_residente_esgoto_ibge        12252023
+    indice_agua_ligacao                           1.6
+    indice_hidrometracao                          99.96
+    indice_macromedicao_volume_disponibilizado    65.59
+    indice_macromedicao                           100.0
+    indice_perda_faturamento                      23.16
+    indice_micromedido_economia                   11.9
+    indice_coleta_esgoto                          74.41
+    indice_tratamento_esgoto                      92.2
+    indice_consumo_agua_faturado                  13.9
+    indice_extensao_agua_ligacao                  6.0
+    indice_extensao_esgoto_ligacao                5.58
+    indice_consumo_agua_per_capita                162.2
+    indice_atendimento_urbano_agua                100.0
+    indice_atendimento_agua_esgoto                97.0
+    indice_volume_agua_economia                   19.6
+    indice_faturamento_agua                       76.84
+    indice_participacao_economia_agua             92.54
+    indice_micromedicao_relativo_agua             99.95
+    indice_esgotamento_agua_consumida             68.6
+    indice_atendimento_esgoto_esgoto              97.0
+    indice_perda_distribuicao_agua                34.38
+    indice_perda_linear_agua                      46.96
+    indice_perda_ligacao_agua                     326.92
+    indice_consumo_agua                           65.62
+    indice_consumo_medio_agua                     11.9
+    indice_atendimento_total_agua                 99.3
+    indice_atendimento_esgoto_agua                96.3
+    indice_fluoretacao_agua                       100.0
+    indice_consumo_energia_agua                   0.19
+    indice_consumo_energia_esgoto                 0.08
+
+  --- São Paulo (SP) / 2021 ---
+    populacao_atendida_agua                       12396372
+    populacao_atentida_esgoto                     12396372
+    populacao_urbana                              12284940
+    populacao_urbana_residente_agua               12284940
+    populacao_urbana_atendida_agua                12284940
+    populacao_urbana_atendida_agua_ibge           12396372
+    populacao_urbana_residente_esgoto             12284940
+    populacao_urbana_atendida_esgoto              12284940
+    populacao_urbana_residente_esgoto_ibge        12396372
+    indice_agua_ligacao                           1.57
+    indice_hidrometracao                          99.97
+    indice_macromedicao_volume_disponibilizado    70.04
+    indice_macromedicao                           100.0
+    indice_perda_faturamento                      15.82
+    indice_micromedido_economia                   11.8
+    indice_coleta_esgoto                          72.92
+    indice_tratamento_esgoto                      97.85
+    indice_consumo_agua_faturado                  14.2
+    indice_extensao_agua_ligacao                  6.3
+    indice_extensao_esgoto_ligacao                5.65
+    indice_consumo_agua_per_capita                162.2
+    indice_atendimento_urbano_agua                100.0
+    indice_atendimento_agua_esgoto                100.0
+    indice_volume_agua_economia                   18.2
+    indice_faturamento_agua                       84.18
+    indice_participacao_economia_agua             92.75
+    indice_micromedicao_relativo_agua             99.84
+    indice_esgotamento_agua_consumida             71.35
+    indice_atendimento_esgoto_esgoto              100.0
+    indice_perda_distribuicao_agua                29.85
+    indice_perda_linear_agua                      37.14
+    indice_perda_ligacao_agua                     260.09
+    indice_consumo_agua                           70.15
+    indice_consumo_medio_agua                     11.8
+    indice_atendimento_total_agua                 100.0
+    indice_atendimento_esgoto_agua                100.0
+    indice_fluoretacao_agua                       100.0
+    indice_consumo_energia_agua                   0.19
+    indice_consumo_energia_esgoto                 0.07
+
+==============================================================================
+PARTE B — SEEG: basedosdados.br_seeg_emissoes.uf
+==============================================================================
+
+  13 colunas em basedosdados.br_seeg_emissoes.uf (linhas: 17930055; tamanho: 1.00 GB)
+    ano                                           INTEGER    Ano
+    sigla_uf                                      STRING     Sigla da Unidade da Federação
+    bioma                                         STRING     Bioma
+    gas                                           STRING     Gás
+    tipo                                          STRING     Tipo
+    recorte                                       STRING     Recorte
+    setor                                         STRING     Setor
+    atividade_economica                           STRING     Atividade Econômica
+    categoria                                     STRING     Categoria
+    subcategoria                                  STRING     Subcategoria
+    produto                                       STRING     Produto
+    detalhamento                                  STRING     Detalhamento
+    emissao                                       FLOAT      Emissão de CO2e
+
+  Valores distintos de 'gas':
+gas  linhas  primeiro  ultimo  ufs
+ 15 1730190      1970    2024   27
+ 14 1730190      1970    2024   27
+ 13 1730190      1970    2024   27
+ 11 1730190      1970    2024   27
+ 12 1730190      1970    2024   27
+  8 1730190      1970    2024   27
+ 10 1730190      1970    2024   27
+  9 1689765      1970    2024   27
+  6 1133275      1970    2024   27
+ 25  786555      1970    2024   27
+  4  669020      1970    2024   27
+ 26  567490      1970    2024   27
+  5  567325      1970    2024   27
+ 16  364155      1970    2024   27
+  7   40425      1970    2024   27
+  3     330      1970    2024    6
+  1     330      1970    2024    6
+ 27      55      1970    2024    1
+
+  Valores distintos de 'tipo':
+tipo   linhas  primeiro  ultimo  ufs
+   2 16195685      1970    2024   27
+   4  1390950      1970    2024   27
+   3   276595      1970    2024   27
+   5    66825      1970    2024   27
+
+  Valores distintos de 'recorte':
+recorte  linhas  primeiro  ultimo  ufs
+      7 5022545      1970    2024   27
+      8 4571270      1970    2024   27
+      3 3163985      1970    2024   27
+     11 2155560      1970    2024   27
+      1 1575035      1970    2024   27
+     10  630630      1970    2024   27
+      9  460845      1970    2024   27
+     12  105105      1970    2024   27
+      2   97020      1970    2024   27
+      4   93335      1970    2024   27
+      6   54725      1970    2024   15
+
+  Valores distintos de 'bioma':
+bioma  linhas  primeiro  ultimo  ufs
+    4 5453800      1970    2024   15
+    3 4524575      1970    2024   13
+    1 2911095      1970    2024    9
+    2 2342945      1970    2024    9
+    5 1800480      1970    2024   27
+    7  475035      1970    2024    2
+    6  422125      1970    2024    1
+
+  Valores distintos de 'setor':
+setor  linhas  primeiro  ultimo  ufs
+    3 9890815      1970    2024   27
+    2 5077270      1970    2024   27
+    1 2494030      1970    2024   27
+    5  374605      1970    2024   27
+    4   93335      1970    2024   27
+
+  Dicionário (1645 linhas; colunas: ['tabela', 'coluna', 'chave', 'cobertura_temporal', 'valor']):
+   tabela              coluna chave cobertura_temporal                                                  valor
+       uf        detalhamento    51               None                                Campo alagado -- Citrus
+       uf        detalhamento    85               None                      Centrais elétricas autoprodutoras
+       uf        detalhamento    88               None                                               Cerâmica
+       uf        detalhamento    95               None                            Citrus -- Formação savânica
+       uf        detalhamento    96               None                                    Citrus -- Mineração
+       uf        detalhamento   205               None                         Formação florestal -- Pastagem
+       uf        detalhamento   208               None                  Formação florestal -- Área urbanizada
+       uf        detalhamento   399               None Restinga herbácea -- Mosaico de agricultura e pastagem
+       uf        detalhamento   407               None                              Restinga herbácea -- Água
+       uf        detalhamento   427               None                                              Solventes
+       uf             produto    37               None                                      Carvão vapor 4500
+       uf             produto   153               None                           Vegetação florestal primária
+municipio           categoria     3               None                               Carbono orgânico no solo
+municipio           categoria     5               None                                       Cultivo de arroz
+municipio        detalhamento    66               None           Cana-de-açúcar -- Outras áreas não vegetadas
+municipio        detalhamento   199               None                    Formação savânica -- Cana-de-açúcar
+municipio        detalhamento   279               None      Outras lavouras temporárias -- Formação florestal
+municipio        detalhamento   377               None                          Restinga herbácea -- Pastagem
+municipio        detalhamento   411               None                        Vitrinas e câmaras frigoríficas
+municipio        detalhamento   438               None                   Área urbanizada -- Floresta alagável
+municipio             produto   108               None                     Propelente em inaladores para asma
+municipio        subcategoria    45               None                    Produção de carvão mineral e outros
+municipio        subcategoria    57               None                                   Produção de magnésio
+       uf        detalhamento     9               None                                    Algodão -- Pastagem
+       uf        detalhamento    42               None                                Café -- Área urbanizada
+       uf        detalhamento    99               None                                         Citrus -- Água
+       uf        detalhamento   112               None                             Dendê -- Floresta alagável
+       uf        detalhamento   146               None                   Floresta alagável -- Área urbanizada
+       uf        detalhamento   165               None                Floresta plantada -- Praia duna e areal
+       uf        detalhamento   265               None Mosaico de agricultura e pastagem -- Formação savânica
+       uf        detalhamento   289               None           Outras lavouras temporárias -- Campo alagado
+       uf        detalhamento   299               None      Outras lavouras temporárias -- Praia duna e areal
+       uf        detalhamento   314               None       Outras áreas não vegetadas -- Formação florestal
+       uf        detalhamento   337               None                         Pastagem -- Formação florestal
+       uf             produto    73               None                Floresta secundária -- Uso agropecuário
+       uf             produto   126               None                                   Querosene de aviação
+       uf             recorte     6               None                                     Emissões fugitivas
+       uf        subcategoria     1               None                                           Agropecuária
+       uf        subcategoria     5               None                                                  Aéreo
+       uf        subcategoria    21               None                  Fertilizantes sintéticos nitrogenados
+municipio           categoria    18               None                                  Produção e uso de CFs
+municipio        detalhamento     2               None                                               AC split
+municipio        detalhamento    49               None                             Campo alagado -- Mineração
+municipio        detalhamento    76               None                                      Carvão vapor 6000
+municipio        detalhamento    88               None                                    Citrus -- Mineração
+municipio        detalhamento   115               None                                                Espumas
+municipio        detalhamento   217               None                                          Lubrificantes
+municipio        detalhamento   350               None                     Propelente em inaladores para asma
+municipio             produto    68               None                                                    GLP
+municipio             produto    79               None                                      Gás natural úmido
+municipio        subcategoria    82               None                   Transporte de petróleo e gás natural
+municipio        subcategoria    84               None             Tratamento e disposição de dejetos animais
+       uf atividade_economica    10               None                                    Produção Industrial
+       uf               bioma     3               None                                                Cerrado
+       uf        detalhamento   115               None                            Dendê -- Formação florestal
+       uf        detalhamento   261               None     Mosaico de agricultura e pastagem -- Campo alagado
+       uf        detalhamento   272               None              Mosaico de agricultura e pastagem -- Água
+       uf        detalhamento   321               None      Outras áreas não vegetadas -- Restinga arborizada
+       uf        detalhamento   368               None                Praia duna e areal -- Restinga herbácea
+       uf        detalhamento   406               None                              Restinga herbácea -- Soja
+       uf        detalhamento   437               None                                     Vegetação savânica
+       uf        detalhamento   454               None                        Água -- Outras lavouras perenes
+       uf                 gas     6               None                                                CO2 (t)
+       uf                 gas    20               None                                           HFC-152a (t)
+       uf             produto    49               None                                     Coletado e tratado
+       uf        subcategoria    30               None                                      Outras indústrias
+municipio atividade_economica    14               None                                           Silvicultura
+municipio        detalhamento     6               None                                               Alcatrão
+municipio        detalhamento    25               None                                             Automóveis
+municipio        detalhamento   122               None                             Floresta alagável -- Dendê
+municipio        detalhamento   180               None                   Formação florestal -- Cana-de-açúcar
+municipio        detalhamento   182               None                            Formação florestal -- Dendê
+municipio        detalhamento   242               None         Mineração -- Mosaico de agricultura e pastagem
+municipio        detalhamento   322               None                          Pastagem -- Formação savânica
+municipio        detalhamento   369               None                             Restinga herbácea -- Arroz
+municipio        detalhamento   375               None       Restinga herbácea -- Outras lavouras temporárias
+municipio        detalhamento   423               None                                         Água -- Mangue
+municipio             produto    43               None                                      Cloreto de vinila
+municipio             produto    61               None                  Floresta primária -- Uso agropecuário
+municipio             produto   131               None                   Uso agropecuário -- Uso agropecuário
+municipio        subcategoria    13               None                       Deposição de dejetos em pastagem
+municipio        subcategoria    15               None            Disposição em aterros controlados ou lixões
+municipio        subcategoria    28               None                    Não ferrosos e outros da metalurgia
+municipio        subcategoria    36               None                              Produção de acrilonitrila
+municipio        subcategoria    39               None                                        Produção de cal
+municipio        subcategoria    62               None                              Produção de ácido adípico
+       uf        detalhamento    79               None                                           Caprolactama
+       uf        detalhamento    87               None                                                Cerveja
+       uf        detalhamento   110               None                            Coque de petróleo calcinado
+       uf        detalhamento   142               None        Floresta alagável -- Outras áreas não vegetadas
+       uf        detalhamento   170               None                   Floresta plantada -- Área urbanizada
+       uf        detalhamento   194               None                           Formação florestal -- Citrus
+       uf        detalhamento   207               None                             Formação florestal -- Água
+       uf        detalhamento   259               None                                  Mineração -- Pastagem
+       uf        detalhamento   322               None        Outras áreas não vegetadas -- Restinga herbácea
+       uf        detalhamento   404               None               Restinga herbácea -- Restinga arborizada
+       uf        detalhamento   441               None                                          Ácido adípico
+       uf                 gas    19               None                                           HFC-143a (t)
+       uf                 gas    23               None                                             HFC-32 (t)
+       uf                 gas    27               None                                                SF6 (t)
+       uf             produto    43               None                                         Carvão vegetal
+       uf             produto   104               None                                                  Nafta
+       uf             produto   110               None                         Outros energéticos de petróleo
+       uf             produto   156               None   Vegetação não florestal primária -- Uso agropecuário
+       uf        subcategoria    25               None      Mineralização de N associado a perda de C no solo
+       uf        subcategoria    61               None                                Produção de formaldeído
+       uf        subcategoria    72               None                          Produção de polietileno PELBD
+municipio               bioma     2               None                                               Caatinga
+municipio           categoria    20               None                                                Público
+municipio        detalhamento    22               None                             Arroz -- Restinga herbácea
+municipio        detalhamento    83               None                                Citrus -- Campo alagado
+municipio        detalhamento    85               None                           Citrus -- Formação campestre
+municipio        detalhamento   285               None      Outras lavouras temporárias -- Praia duna e areal
+municipio        detalhamento   321               None                         Pastagem -- Formação florestal
+municipio        detalhamento   347               None                Praia duna e areal -- Restinga herbácea
+municipio        detalhamento   348               None                             Praia duna e areal -- Soja
+municipio        detalhamento   401               None                                             Subproduto
+municipio             produto    92               None                                                Metanol
+municipio             produto   151               None                                       Álcool hidratado
+municipio        subcategoria    18               None                                       Ferro gusa e aço
+municipio        subcategoria    29               None                          Ocorrência de queima de pasto
+       uf           categoria     8               None                                   Efluentes domésticos
+       uf        detalhamento    37               None                              Café -- Formação savânica
+       uf        detalhamento    43               None                                          Cal calcítica
+       uf        detalhamento    56               None     Campo alagado -- Mosaico de agricultura e pastagem
+       uf        detalhamento   145               None                              Floresta alagável -- Água
+       uf        detalhamento   173               None                            Formação campestre -- Arroz
+       uf        detalhamento   191               None                            Formação florestal -- Arroz
+       uf        detalhamento   206               None                             Formação florestal -- Soja
+       uf        detalhamento   347               None                          Pastagem -- Restinga herbácea
+       uf        detalhamento   443               None                                          Ácido nítrico
+       uf        detalhamento   463               None                               Área urbanizada -- Arroz
+       uf        detalhamento   483               None                                     Ônibus rodoviários
+       uf                 gas    18               None                                           HFC-134a (t)
+       uf             produto   103               None                                                   Muar
+       uf             produto   155               None       Vegetação não florestal primária -- Silvicultura
+       uf             recorte     8               None                                 Fora de área protegida
+       uf               setor     3               None                     Mudança de Uso da Terra e Floresta
+       uf        subcategoria    24               None                                            Incineração
+       uf        subcategoria    34               None                                        Produção de ABS
+       uf        subcategoria    55               None                               Produção de dicloroetano
+       uf        subcategoria    57               None                                      Produção de eteno
+       uf        subcategoria    80               None                             Produção de óxido de eteno
+       uf        subcategoria    91               None                                             Rodoviário
+municipio           categoria    12               None                                             Industrial
+municipio        detalhamento    38               None                                         Cal dolomítica
+municipio        detalhamento   117               None                                 Extintores de incêndio
+municipio        detalhamento   133               None                              Floresta alagável -- Água
+municipio        detalhamento   141               None                             Floresta plantada -- Dendê
+municipio        detalhamento   159               None                          Formação campestre -- Algodão
+... (+1495 linhas)
+
+  Soma de 'emissao' (todas as UFs) por ano e combinação — procure combinações que se repetem ou somam bem mais que o total nacional publicado pelo SEEG (compararemos na próxima rodada):
+ ano gas tipo recorte  emissao_total  ufs
+2005   1    2       4           10.0    6
+2005  10    2       1    140913516.0   27
+2005  10    2      10     13754880.0   27
+2005  10    2      11     26767885.0   27
+2005  10    2      12      6214149.0   27
+2005  10    2       2      4316996.0   27
+2005  10    2       3     62756569.0   27
+2005  10    2       4     57472218.0   27
+2005  10    2       6     13335380.0   15
+2005  10    2       7    236522212.0   27
+2005  10    2       8   1745796530.0   27
+2005  10    2       9      9095014.0   27
+2005  10    3       1     95972415.0   27
+2005  10    3       3     13613654.0   27
+2005  10    3       8     62931363.0   27
+2005  10    4       3   -290932332.0   27
+2005  10    4       8   -147353181.0   27
+2005  10    5       1   -132935484.0   27
+2005  11    2       1    150668541.0   27
+2005  11    2      10     13696099.0   27
+2005  11    2      11     28384602.0   27
+2005  11    2      12      7176116.0   27
+2005  11    2       2      4801518.0   27
+2005  11    2       3     62756569.0   27
+2005  11    2       4     67388690.0   27
+2005  11    2       6     14047155.0   15
+2005  11    2       7    236644469.0   27
+2005  11    2       8   1745796530.0   27
+2005  11    2       9      9056147.0   27
+2005  11    3       1     95999552.0   27
+2005  11    3       3     13670318.0   27
+2005  11    3       8     63092256.0   27
+2005  11    4       3   -290932332.0   27
+2005  11    4       8   -147353181.0   27
+2005  11    5       1   -132935484.0   27
+2005  12    2       1    409234243.0   27
+2005  12    2      10     18222277.0   27
+2005  12    2      11     73370452.0   27
+2005  12    2      12     29586227.0   27
+2005  12    2       2     16731788.0   27
+2005  12    2       3     62756569.0   27
+2005  12    2       4     58990890.0   27
+2005  12    2       6     16809282.0   15
+2005  12    2       7    238299162.0   27
+2005  12    2       8   1745796530.0   27
+2005  12    2       9     12048950.0   27
+2005  12    3       1     97039672.0   27
+2005  12    3       3     15655701.0   27
+2005  12    3       8     68354009.0   27
+2005  12    4       3   -290932332.0   27
+2005  12    4       8   -147353181.0   27
+2005  12    5       1   -132935484.0   27
+2005  13    2       1    463008327.0   27
+2005  13    2      10     17516899.0   27
+2005  13    2      11     82150658.0   27
+2005  13    2      12     35082541.0   27
+2005  13    2       2     19459908.0   27
+2005  13    2       3     62756569.0   27
+2005  13    2       4     58857978.0   27
+2005  13    2       6     17620495.0   15
+2005  13    2       7    238365690.0   27
+2005  13    2       8   1745796530.0   27
+2005  13    2       9     11582539.0   27
+2005  13    3       1     97124572.0   27
+2005  13    3       3     15937756.0   27
+2005  13    3       8     69178426.0   27
+2005  13    4       3   -290932332.0   27
+2005  13    4       8   -147353181.0   27
+2005  13    5       1   -132935484.0   27
+2005  14    2       1    495821253.0   27
+2005  14    2      10     15577108.0   27
+2005  14    2      11     86980646.0   27
+2005  14    2      12     39202359.0   27
+2005  14    2       2     21350990.0   27
+2005  14    2       3     62756569.0   27
+2005  14    2       4     58025769.0   27
+2005  14    2       6     18223944.0   15
+2005  14    2       7    238133211.0   27
+2005  14    2       8   1745796530.0   27
+2005  14    2       9     10299909.0   27
+2005  14    3       1     97168572.0   27
+2005  14    3       3     15989930.0   27
+2005  14    3       8     69434119.0   27
+2005  14    4       3   -290932332.0   27
+2005  14    4       8   -147353181.0   27
+2005  14    5       1   -132935484.0   27
+2005  15    2       1    483943896.0   27
+2005  15    2      10     16047360.0   27
+2005  15    2      11     85151207.0   27
+2005  15    2      12     37828777.0   27
+2005  15    2       2     20701252.0   27
+2005  15    2       3     62756569.0   27
+2005  15    2       4     66757196.0   27
+2005  15    2       6     18591760.0   15
+2005  15    2       7    238273083.0   27
+2005  15    2       8   1745796530.0   27
+2005  15    2       9     10610850.0   27
+2005  15    3       1     97156555.0   27
+2005  15    3       3     15952618.0   27
+2005  15    3       8     69303561.0   27
+2005  15    4       3   -290932332.0   27
+2005  15    4       8   -147353181.0   27
+2005  15    5       1   -132935484.0   27
+2005  16    2       4         2587.0   12
+2005  16    2       7       475009.0   27
+2005  25    2       1       313171.0   27
+2005  25    2      10        58782.0   27
+2005  25    2      11        73125.0   27
+2005  25    2      12           55.0   27
+2005  25    2       2         6459.0   27
+2005  25    2       4        22925.0   12
+2005  25    2       6          207.0   14
+2005  25    2       7        11766.0   27
+2005  25    2       9        38868.0   27
+2005  25    3       1         4071.0   27
+2005  25    3       3         6640.0   27
+2005  25    3       8        15109.0   27
+2005  26    2       1        78234.0   27
+2005  26    2      11       617965.0   27
+2005  26    2       4         3864.0    7
+2005  26    2       7      1903309.0   27
+2005  26    3       1        75596.0   27
+2005  26    3       3       115197.0   27
+2005  26    3       8       241177.0   27
+2005  27    2       4           19.0    1
+2005   3    2       4          124.0    6
+2005   4    2       1     14383215.0   27
+2005   4    2      11      2414382.0   27
+2005   4    2      12      1374382.0   27
+2005   4    2       2       701404.0   27
+2005   4    2       4         5493.0   12
+2005   4    2       6       203423.0   15
+2005   4    2       7        51928.0   27
+2005   4    3       1        44582.0   27
+2005   4    3       3        90434.0   27
+2005   4    3       8       251432.0   27
+2005   5    2       1      2108835.0   27
+2005   5    2      11     37368697.0   27
+2005   5    2       4        89860.0    7
+2005   5    2       7      2681754.0   27
+2005   5    3       1      1259930.0   27
+2005   5    3       3      2217037.0   27
+2005   5    3       8      5461586.0   27
+2005   6    2       1     10083505.0   27
+2005   6    2      12       693095.0   27
+2005   6    2       3     62756569.0   27
+2005   6    2       4     50413363.0   27
+2005   6    2       6     12473323.0   14
+2005   6    2       7    233561372.0   27
+2005   6    2       8   1745796530.0   27
+2005   6    3       1     94841579.0   27
+2005   6    3       3     11698093.0   27
+2005   6    3       8     58390082.0   27
+2005   6    4       3   -290932332.0   27
+2005   6    4       8   -147353181.0   27
+2005   6    5       1   -132935484.0   27
+2005   7    2       1       827849.0   27
+2005   7    2      12      7592149.0   27
+2005   7    2       2      5250921.0   27
+2005   8    2       1    166573213.0   27
+2005   8    2      10     15871015.0   27
+2005   8    2      11     31814779.0   27
+2005   8    2      12      7592149.0   27
+2005   8    2       2      5250921.0   27
+2005   8    2       3     62756569.0   27
+2005   8    2       4     58887272.0   27
+2005   8    2       6     13546244.0   15
+2005   8    2       7    236997702.0   27
+2005   8    2       8   1745796530.0   27
+2005   8    2       9     10494247.0   27
+2005   8    3       1     96163536.0   27
+2005   8    3       3     13943138.0   27
+2005   8    3       8     63726726.0   27
+2005   8    4       3   -290932332.0   27
+2005   8    4       8   -147353181.0   27
+2005   8    5       1   -132935484.0   27
+2005   9    2       1    165745364.0   27
+2005   9    2      10     15871015.0   27
+2005   9    2      11     31814779.0   27
+2005   9    2       3     62756569.0   27
+2005   9    2       4     58887272.0   27
+2005   9    2       6     13546244.0   15
+2005   9    2       7    236997702.0   27
+2005   9    2       8   1745796530.0   27
+2005   9    2       9     10494247.0   27
+2005   9    3       1     96163536.0   27
+2005   9    3       3     13943138.0   27
+2005   9    3       8     63726726.0   27
+2005   9    4       3   -290932332.0   27
+2005   9    4       8   -147353181.0   27
+2005   9    5       1   -132935484.0   27
+2010   1    2       4            6.0    6
+2010  10    2       1    152597708.0   27
+2010  10    2      10     14838121.0   27
+2010  10    2      11     10899867.0   27
+2010  10    2      12      6848077.0   27
+2010  10    2       2      4629900.0   27
+2010  10    2       3     57470276.0   27
+2010  10    2       4     67249958.0   27
+2010  10    2       6     14121742.0   15
+... (+755 linhas)
+
+  Valores de sigla_uf (conferir se há 'BR'/'ND'/total nacional misturado):
+sigla_uf  linhas  primeiro  ultimo
+      AC  218845      1970    2024
+      AL  573980      1970    2024
+      AM  342705      1970    2024
+      AP  286275      1970    2024
+      BA 1238435      1970    2024
+      CE  359755      1970    2024
+      DF  338525      1970    2024
+      ES  445060      1970    2024
+      GO  683265      1970    2024
+      MA  825880      1970    2024
+      MG 1220615      1970    2024
+      MS  971300      1970    2024
+      MT 1068320      1970    2024
+      PA  784575      1970    2024
+      PB  626120      1970    2024
+      PE  629915      1970    2024
+      PI  665775      1970    2024
+      PR  905080      1970    2024
+      RJ  419815      1970    2024
+      RN  696025      1970    2024
+      RO  583220      1970    2024
+      RR  338140      1970    2024
+      RS  892705      1970    2024
+      SC  431860      1970    2024
+      SE  625955      1970    2024
+      SP 1100000      1970    2024
+      TO  657910      1970    2024

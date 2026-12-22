@@ -1,0 +1,8 @@
+imf-dm-export-20261218_divida.xls: 'General government gross debt (Percent of GDP)' -> divida_bruta_gg_pib (507 valores, 20 países)
+imf-dm-export-20261221_expenditure.xls: 'Revenue (% of GDP)' -> receita_gg_pib (506 valores, 20 países)
+imf-dm-export-20261221_revenue.xls: 'Expenditure (% of GDP)' -> despesa_gg_pib (506 valores, 20 países)
+
+Último ano com valor (Brasil e alguns comparadores):
+  despesa_gg_pib         BRA 2025: 46.9 | USA 2025: 37.6 | DEU 2025: 50.1 | CHL 2025: 26.2 | CHN 2025: 32.9
+  divida_bruta_gg_pib    BRA 2025: 93.3 | USA 2025: 124.4 | DEU 2025: 62.7 | CHL 2025: 41.5 | CHN 2025: 98.6
+  receita_gg_pib         BRA 2025: 39.5 | USA 2025: 30.5 | DEU 2025: 47.2 | CHL 2025: 23.5 | CHN 2025: 25.0

@@ -1,0 +1,49 @@
+  Brasil/despesa_funcao: 134 ano(s)/detalhe(s) sem as 27 UFs; sem valor do Brasil (ex.: [2013, 2014, 2015, 2016, 2017, 2018]).
+
+dim_dimensao: 6 linhas | dim_territorio: 28 | dim_indicador_v2: 30 | fato_indicador_v2: 23020 | dim_quebra_serie: 9 | dim_exercicio_governador: 24
+
+Por indicador: linhas | anos | UFs (por ano, mín-máx) | detalhes | linhas com qualidade ≠ ok | Brasil
+  pib_per_capita                    616 | 2002-2023 (22 anos) | 27-27 | 1 | 28 | BR 22
+  gini                              378 | 2012-2025 (14 anos) | 27-27 | 1 | 0 | BR 0
+  desocupacao                       378 | 2012-2025 (14 anos) | 27-27 | 1 | 0 | BR 0
+  emprego_formal                    560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  idhm                               81 | 1991-2010 (3 anos) | 27-27 | 1 | 0 | BR 0
+  idhm_renda                         81 | 1991-2010 (3 anos) | 27-27 | 1 | 0 | BR 0
+  despesa_funcao                   8910 | 2013-2025 (13 anos) | 27-27 | 28 | 0 | BR 216
+  mortalidade_infantil              594 | 2002-2023 (22 anos) | 27-27 | 1 | 0 | BR 0
+  rmm_3anos                         486 | 2006-2023 (18 anos) | 27-27 | 1 | 0 | BR 0
+  pct_maes_menores_20               560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  pct_prenatal_7mais                560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  pct_cesareas                      560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  pct_prematuros                    392 | 2010-2023 (14 anos) | 27-27 | 1 | 56 | BR 14
+  pct_baixo_peso                    560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  esperanca_vida                    702 | 2000-2025 (26 anos) | 27-27 | 1 | 702 | BR 0
+  idhm_longevidade                   81 | 1991-2010 (3 anos) | 27-27 | 1 | 0 | BR 0
+  ideb                              806 | 2005-2023 (10 anos) | 27-27 | 3 | 0 | BR 0
+  analfabetismo                     216 | 2016-2025 (8 anos) | 27-27 | 1 | 0 | BR 0
+  ideb_aprovacao                    806 | 2005-2023 (10 anos) | 27-27 | 3 | 0 | BR 0
+  idhm_educacao                      81 | 1991-2010 (3 anos) | 27-27 | 1 | 0 | BR 0
+  taxa_homicidios                   560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  mortes_transito                   560 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 20
+  mortes_mulheres_agressao          560 | 2004-2023 (20 anos) | 27-27 | 1 | 309 | BR 20
+  pct_indeterminada_mulheres        540 | 2004-2023 (20 anos) | 27-27 | 1 | 0 | BR 0
+  saneamento_agua                   588 | 2002-2022 (21 anos) | 27-27 | 1 | 4 | BR 21
+  saneamento_esgoto                 588 | 2002-2022 (21 anos) | 27-27 | 1 | 0 | BR 21
+  emissoes_per_capita_sem_mut       616 | 2002-2023 (22 anos) | 27-27 | 1 | 0 | BR 22
+  emissoes_brutas                   700 | 2000-2024 (25 anos) | 27-27 | 1 | 0 | BR 25
+  emissoes_uso_da_terra             700 | 2000-2024 (25 anos) | 27-27 | 1 | 0 | BR 25
+  desmatamento_amazonia             200 | 2004-2023 (20 anos) | 9-9 | 1 | 20 | BR 20  ← 20 ano(s) com menos de 27 UFs
+
+Valores do Brasil em 2019 e 2023 (conferência com números publicados):
+  pib_per_capita                2019: 35,161.70  2023: 52,669.95
+  taxa_homicidios               2019: 20.95  2023: 20.91
+  mortes_transito               2019: 15.20  2023: 16.79
+  saneamento_agua               2019: 83.71
+  saneamento_esgoto             2019: 54.06
+  emissoes_per_capita_sem_mut   2019: 5.17  2023: 5.65
+  pct_cesareas                  2019: 56.34  2023: 59.61
+  pct_prenatal_7mais            2019: 72.75  2023: 77.50
+  pct_maes_menores_20           2019: 14.72  2023: 11.95
+  emprego_formal                2019: 222.30  2023: 268.65
+
+Avisos: 0

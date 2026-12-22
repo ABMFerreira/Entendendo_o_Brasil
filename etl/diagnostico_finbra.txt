@@ -1,0 +1,72 @@
+[INFO] 326 datasets listados no projeto basedosdados.
+Datasets candidatos: ['br_cgu_despesas_publicas', 'br_cgu_orcamento_publico', 'br_me_siconfi', 'br_seeg_emissoes', 'br_sp_gov_orcamento', 'br_stn_capag']
+
+=== br_cgu_despesas_publicas ===
+  tabela: execucao
+  tabela: favorecido
+
+=== br_cgu_orcamento_publico ===
+  tabela: orcamento
+
+=== br_me_siconfi ===
+  tabela: brasil_despesas_funcao
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: brasil_despesas_orcamentarias
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: brasil_execucao_restos_pagar
+  tabela: brasil_execucao_restos_pagar_funcao
+  tabela: brasil_receitas_orcamentarias
+  tabela: brasil_variacoes_patrimoniais
+  tabela: municipio_balanco_patrimonial
+  tabela: municipio_despesas_funcao
+    anos: 1996 a 2025 (30 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'id_municipio', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: municipio_despesas_orcamentarias
+    anos: 1989 a 2025 (37 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'id_municipio', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: municipio_execucao_restos_pagar
+  tabela: municipio_execucao_restos_pagar_funcao
+  tabela: municipio_receitas_orcamentarias
+  tabela: municipio_variacoes_patrimoniais
+  tabela: uf_despesas_funcao
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: uf_despesas_orcamentarias
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: uf_execucao_restos_pagar
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: uf_execucao_restos_pagar_funcao
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: uf_receitas_orcamentarias
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'estagio', 'portaria', 'conta', 'estagio_bd', 'id_conta_bd', 'conta_bd', 'valor']
+  tabela: uf_variacoes_patrimoniais
+    anos: 2013 a 2025 (13 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'portaria', 'conta', 'id_conta_bd', 'conta_bd', 'valor']
+
+=== br_seeg_emissoes ===
+  tabela: brasil
+  tabela: dicionario
+  tabela: municipio
+  tabela: uf
+    anos: 1970 a 2024 (55 anos distintos)
+    colunas: ['ano', 'sigla_uf', 'bioma', 'gas', 'tipo', 'recorte', 'setor', 'atividade_economica', 'categoria', 'subcategoria', 'produto', 'detalhamento', 'emissao']
+
+=== br_sp_gov_orcamento ===
+  tabela: despesa
+    anos: 2010 a 2020 (11 anos distintos)
+    colunas: ['ano', 'orgao', 'uo', 'unidade_gestora', 'fonte_de_recursos', 'funcao', 'subfuncao', 'programa', 'acao', 'funcional_programatica', 'elemento', 'dotacao_inicial', 'dotacao_atual', 'empenhado']
+  tabela: receita_arrecadada
+  tabela: receita_prevista
+
+=== br_stn_capag ===
+  tabela: estados
+    anos: 2018 a 2025 (8 anos distintos)
+    colunas: ['ano', 'data_referencia', 'sigla_uf', 'indicador_endividamento', 'nota_endividamento', 'indicador_poupanca_corrente', 'nota_poupanca_corrente', 'indicador_liquidez', 'nota_liquidez', 'nota_capag', 'icf', 'observacao']
+  tabela: municipios
+  tabela: municipios_base_calculo

@@ -1,0 +1,17 @@
+
+  Tabela 7113: Taxa de analfabetismo das pessoas de 15 anos ou mais de idade, por sexo e grupo de idade
+    pesquisa: Pesquisa Nacional por Amostra de Domicílios Contínua anual; periodicidade: anual; UF (N3): sim; períodos: 2016 a 2025 (8)
+    variáveis: 10267=Taxa de analfabetismo das pessoas de 15 anos ou mais de idad; 10268=Coeficiente de variação - Taxa de analfabetismo das pessoas 
+    classificação 2 (Sexo): 6794=Total; 4=Homens; 5=Mulheres
+    classificação 58 (Grupo de idade): 2795=15 anos ou mais; 100452=18 anos ou mais; 108866=25 anos ou mais; 109012=40 anos ou mais; 3302=60 anos ou mais
+
+  Tabela 7362: Esperança de vida ao nascer e Taxa de mortalidade infantil, por sexo
+    pesquisa: Projeção da População; periodicidade: anual; UF (N3): sim; períodos: 2018 a 2018 (1)
+    variáveis: 2503=Esperança de vida ao nascer; 1940=Taxa de mortalidade infantil
+    classificação 2 (Sexo): 6794=Total; 4=Homens; 5=Mulheres
+    classificação 1933 (Ano): 116338=2000; 116336=2001; 116335=2002; 116334=2003; 116332=2004; 116331=2005
+
+  Tabela 7360: Indicadores implícitos na projeção da população
+    pesquisa: Projeção da População; periodicidade: anual; UF (N3): sim; períodos: 2018 a 2018 (1)
+    variáveis: 10600=Nascimentos; 10601=Óbitos; 10602=Saldo migratório total; 10603=Saldo migratório interno; 10604=Saldo migratório internacional; 10605=Taxa de crescimento geométrico
+    classificação 1933 (Ano): 116338=2000; 116336=2001; 116335=2002; 116334=2003; 116332=2004; 116331=2005

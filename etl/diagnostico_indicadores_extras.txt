@@ -1,0 +1,646 @@
+
+==============================================================================
+PARTE A — SIM: causas externas, maternas e neonatais
+==============================================================================
+
+  94 colunas em basedosdados.br_ms_sim.microdados (linhas: 36723995; tamanho: 10.90 GB)
+    ano                                      INTEGER    Ano
+    sigla_uf                                 STRING     Sigla da Unidade da Federação
+    tipo_obito                               STRING     Tipo do Óbito
+    causa_basica                             STRING     Causa Básica (CID-10)
+    data_obito                               DATE       Data do Óbito
+    data_nascimento                          DATE       Data de Nascimento
+    idade                                    FLOAT      Idade
+    sexo                                     STRING     Sexo
+    raca_cor                                 STRING     Raça ou Cor
+    escolaridade                             STRING     Escolaridade
+    local_ocorrencia                         STRING     Local de Ocorrência
+    idade_mae                                INTEGER    Idade da Mãe
+    escolaridade_mae                         STRING     Escolaridade da Mãe
+    obito_parto                              STRING     Como Foi a Morte em Relação ao Parto
+    obito_gravidez                           STRING     Óbito na Gravidez
+    obito_puerperio                          STRING     Óbito no Puerperio
+    circunstancia_obito                      STRING     Circunstância do Óbito
+    data_atestado                            DATE       Data do Atestado
+    data_investigacao                        DATE       Data da Investigação
+    causa_basica_original                    STRING     Causa Básica Original
+    data_cadastro                            DATE       Data do Cadastro
+    data_recebimento                         DATE       Data do Recebimento
+    causa_basica_pre                         STRING     Causa Básica Informada Antes da Resseleção
+    tipo_obito_ocorrencia                    STRING     Tipo de Ocorrência do Óbito
+    data_cadastro_informacao                 DATE       Data do Cadastro da Informação
+    data_cadastro_investigacao               DATE       Data do Cadastro da Investigação
+    data_recebimento_original                DATE       Data de Recebimento do Original
+    data_recebimento_original_a              DATE       Data de Recebimento do Original A
+    causa_materna                            STRING     Causa Externa Associada a uma Causa Materna
+    escolaridade_2010                        STRING     Escolaridade 2010
+    escolaridade_mae_2010                    STRING     Escolaridade 2010 da Mãe
+    escolaridade_falecido_2010_agr           STRING     Escolaridade 2010 Agregada do(a) Falecido(a)
+    escolaridade_mae_2010_agr                STRING     Escolaridade 2010 Agregada da Mãe
+    data_conclusao_investigacao              DATE       Data de Conclusão da Investigação
+    data_conclusao_caso                      DATE       Data de Conclusão do Caso
+
+  Contagens nacionais por ano (comparar com a ordem de grandeza publicada pelo Ministério da Saúde):
+ ano  transito  agressao_mulheres_sexo2  agressao_mulheres_feminino  agressao_total  intervencao_legal  causas_maternas  neonatais_por_data  obitos_total
+2012     44812                        0                        4719           56337                708             1647               26891       1181166
+2013     42266                        0                        4762           56804                592             1787               26483       1210474
+2014     43780                        0                        4832           59681                793             1889               26509       1227039
+2015     38651                        0                        4616           58138                942             1896               26336       1264175
+2016     37345                        0                        4635           61143               1374             1814               24973       1309774
+2017     35375                        0                        4928           63748               1854             1874               25463       1312663
+2018     32655                        0                        4512           55914               2042             1862               25004       1316719
+2019     31945                        0                        3728           44033               1470             1726               24317       1349801
+2020     32716                        0                        3822           47680               2188             2147               22405       1556824
+2021     33813                        0                        3844           45562               2285             3408               22326       1832649
+2022     33894                        0                        3788           44367               2042             1640               21577       1544266
+2023     34881                        0                        3887           43443               2304             1604               21462       1465610
+
+  Valores de 'sexo' em 2019 (para escolher o filtro certo):
+     sexo      n
+masculino 745519
+ feminino 603725
+     None    557
+
+  Preenchimento de idade e data de nascimento em 2019:
+ idade_nula  nasc_nulo       n
+      False      False 1343288
+       True      False    2722
+       True       True    2409
+      False       True    1382
+
+==============================================================================
+PARTE B — SINASC: pré-natal e idade da mãe
+==============================================================================
+
+  67 colunas em basedosdados.br_ms_sinasc.microdados (linhas: 93347772; tamanho: 20.49 GB)
+    ano                                      INTEGER    Ano
+    sigla_uf                                 STRING     Sigla da Unidade da Federação
+    peso                                     INTEGER    Peso
+    raca_cor                                 STRING     Raça/Cor
+    semana_gestacao                          INTEGER    Número de semanas de gestação
+    semana_gestacao_estimada                 STRING     Método utilizado para verificar n° de semanas de gestação
+    gestacao_agr                             STRING     Semanas de gestação agrupado
+    tipo_parto                               STRING     Tipo de parto
+    idade_mae                                INTEGER    Idade da mãe
+    escolaridade_mae                         STRING     Escolaridade, em anos de estudo concluídos
+    serie_escolar_mae                        STRING     Última série escolar concluída da mãe
+    escolaridade_2010_mae                    STRING     Escolaridade 2010
+    escolaridade_2010_agr_mae                STRING     Escolaridade 2010 agregada
+    raca_cor_mae                             STRING     Tipo de raça e cor da mãe
+    gestacoes_ant                            INTEGER    Número de gestações anteriores
+    quantidade_parto_normal                  INTEGER    Número de partos vaginais
+    quantidade_parto_cesareo                 INTEGER    Número de partos cesáreos
+    inducao_parto                            STRING     Houve indução do trabalho de parto?
+    cesarea_antes_parto                      STRING     Cesárea ocorreu antes do trabalho de parto iniciar
+    data_declaracao                          DATE       Data do preenchimento da declaração
+
+  Distribuição de 'semana_gestacao' em 2019:
+valor      n
+   39 821685
+   38 582524
+   40 546733
+   37 261743
+   41 217309
+   36 120116
+   35  67744
+   42  44348
+   34  41639
+ None  37092
+   33  24774
+   32  16781
+   43  12754
+   31  10835
+   30   7793
+
+  Distribuição de 'semana_gestacao_estimada' em 2019:
+valor       n
+    8 1458180
+    2  565466
+    1  564214
+    9  224194
+ None   37092
+
+  Distribuição de 'gestacao_agr' em 2019:
+valor       n
+    5 2430688
+    4  271116
+    6   66314
+ None   35311
+    3   28758
+    2   14474
+    1    1483
+    9    1002
+
+  Distribuição de 'tipo_parto' em 2019:
+valor       n
+    2 1604189
+    1 1243104
+ None    1779
+    9      74
+
+  Distribuição de 'quantidade_parto_normal' em 2019:
+valor       n
+    0 1766166
+    1  523245
+    2  240472
+    3  108648
+ None  105934
+    4   51246
+    5   25215
+    6   13249
+    7    6818
+    8    3729
+    9    2044
+   10    1128
+   11     520
+   12     261
+   13     113
+
+  Distribuição de 'quantidade_parto_cesareo' em 2019:
+valor       n
+    0 1932106
+    1  602452
+    2  159277
+ None  118657
+    3   30660
+    4    4645
+    5     749
+    6     155
+   10     154
+   20      55
+    7      42
+   11      36
+   99      20
+   22      20
+    8      18
+
+  Nascimentos e idade da mãe (conferir ordem de grandeza: ~2,8 a 3 milhões de nascidos por ano):
+ ano  nascidos  maes_menores_20  maes_menores_15  idade_mae_nula
+2004   3026548           661290            26276            5060
+2010   2861868           552630            27049               0
+2015   3017668           547565            26701              50
+2019   2849146           419255            19333              36
+2023   2537576           303281            13941              23
+
+==============================================================================
+PARTE C — INEP: indicadores educacionais
+==============================================================================
+
+  Tabelas em basedosdados.br_inep_indicadores_educacionais: ['brasil', 'brasil_remuneracao_docentes', 'brasil_taxa_transicao', 'escola', 'escola_nivel_socioeconomico', 'fluxo_educacao_superior', 'municipio', 'municipio_taxa_transicao', 'regiao', 'regiao_taxa_transicao', 'uf', 'uf_remuneracao_docentes', 'uf_taxa_transicao']
+
+  215 colunas em basedosdados.br_inep_indicadores_educacionais.uf (linhas: 9021; tamanho: 0.01 GB)
+    ano                                      INTEGER    Ano
+    sigla_uf                                 STRING     Sigla da Unidade da Federação
+    localizacao                              STRING     Localização
+    rede                                     STRING     Rede Escolar
+    atu_ei                                   FLOAT      Média de Alunos por Turma - Educação Infantil
+    atu_ei_creche                            FLOAT      Média de Alunos por Turma - Educação Infantil Creche
+    atu_ei_pre_escola                        FLOAT      Média de Alunos por Turma - Educação Infantil Pré escola
+    atu_ef                                   FLOAT      Média de Alunos por Turma - Ensino Fundamental
+    atu_ef_anos_iniciais                     FLOAT      Média de Alunos por Turma - Ensino Fundamental Anos Iniciais
+    atu_ef_anos_finais                       FLOAT      Média de Alunos por Turma - Ensino Fundamental Anos Finais
+    atu_ef_1_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 1º ano
+    atu_ef_2_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 2º ano
+    atu_ef_3_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 3º ano
+    atu_ef_4_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 4º ano
+    atu_ef_5_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 5º ano
+    atu_ef_6_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 6º ano
+    atu_ef_7_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 7º ano
+    atu_ef_8_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 8º ano
+    atu_ef_9_ano                             FLOAT      Média de Alunos por Turma - Ensino Fundamental 9º ano
+    atu_ef_turmas_unif_multi_fluxo           FLOAT      Média de Alunos por Turma - Ensino Fundamental - Turmas Unificadas, Multi, Multietapa e Correção de fluxo
+    atu_em                                   FLOAT      Média de Alunos por Turma - Ensino Médio
+    atu_em_1_ano                             FLOAT      Média de Alunos por Turma - Ensino Médio 1º ano
+    atu_em_2_ano                             FLOAT      Média de Alunos por Turma - Ensino Médio 2º ano
+    atu_em_3_ano                             FLOAT      Média de Alunos por Turma - Ensino Médio 3º ano
+    atu_em_4_ano                             FLOAT      Média de Alunos por Turma - Ensino Médio 4º ano
+    atu_em_nao_seriado                       FLOAT      Média de Alunos por Turma - Ensino Médio Não Seriado
+    had_ei                                   FLOAT      Média de Horas-Aula diária - Educação Infantil
+    had_ei_creche                            FLOAT      Média de Horas-Aula diária - Educação Infantil Creche
+    had_ei_pre_escola                        FLOAT      Média de Horas-Aula diária - Educação Infantil Pré-escola
+    had_ef                                   FLOAT      Média de Horas-Aula diária - Ensino Fundamental
+    had_ef_anos_iniciais                     FLOAT      Média de Horas-Aula diária - Ensino Fundamental Anos Iniciais
+    had_ef_anos_finais                       FLOAT      Média de Horas-Aula diária - Ensino Fundamental Anos Finais
+    had_ef_1_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 1º ano
+    had_ef_2_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 2º ano
+    had_ef_3_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 3º ano
+    had_ef_4_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 4º ano
+    had_ef_5_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 5º ano
+    had_ef_6_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 6º ano
+    had_ef_7_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 7º ano
+    had_ef_8_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 8º ano
+    had_ef_9_ano                             FLOAT      Média de Horas-Aula diária - Ensino Fundamental 9º ano
+    had_em                                   FLOAT      Média de Horas-Aula diária - Ensino Médio
+    had_em_1_ano                             FLOAT      Média de Horas-Aula diária - Ensino Médio 1º ano
+    had_em_2_ano                             FLOAT      Média de Horas-Aula diária - Ensino Médio 2º ano
+    had_em_3_ano                             FLOAT      Média de Horas-Aula diária - Ensino Médio 3º ano
+    had_em_4_ano                             FLOAT      Média de Horas-Aula diária - Ensino Médio 4º ano
+    had_em_nao_seriado                       FLOAT      Média de Horas-Aula diária - Ensino Médio Não Seriado
+    tdi_ef                                   FLOAT      Taxa de distorção idade-série - Ensino Fundamental
+    tdi_ef_anos_iniciais                     FLOAT      Taxa de distorção idade-série - Ensino Fundamental Anos Iniciais
+    tdi_ef_anos_finais                       FLOAT      Taxa de distorção idade-série - Ensino Fundamental Anos Finais
+    tdi_ef_1_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 1º ano
+    tdi_ef_2_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 2º ano
+    tdi_ef_3_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 3º ano
+    tdi_ef_4_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 4º ano
+    tdi_ef_5_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 5º ano
+    tdi_ef_6_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 6º ano
+    tdi_ef_7_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 7º ano
+    tdi_ef_8_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 8º ano
+    tdi_ef_9_ano                             FLOAT      Taxa de distorção idade-série - Ensino Fundamental 9º ano
+    tdi_em                                   FLOAT      Taxa de distorção idade-série - Ensino Médio
+    tdi_em_1_ano                             FLOAT      Taxa de distorção idade-série - Ensino Médio 1º ano
+    tdi_em_2_ano                             FLOAT      Taxa de distorção idade-série - Ensino Médio 2º ano
+    tdi_em_3_ano                             FLOAT      Taxa de distorção idade-série - Ensino Médio 3º ano
+    tdi_em_4_ano                             FLOAT      Taxa de distorção idade-série - Ensino Médio 4º ano
+    taxa_aprovacao_ef                        FLOAT      Taxa de Aprovação - Ensino Fundamental
+    taxa_aprovacao_ef_anos_iniciais          FLOAT      Taxa de Aprovação - Ensino Fundamental Anos Iniciais
+    taxa_aprovacao_ef_anos_finais            FLOAT      Taxa de Aprovação - Ensino Fundamental Anos Finais
+    taxa_aprovacao_ef_1_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 1º ano
+    taxa_aprovacao_ef_2_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 2º ano
+    taxa_aprovacao_ef_3_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 3º ano
+    taxa_aprovacao_ef_4_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 4º ano
+    taxa_aprovacao_ef_5_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 5º ano
+    taxa_aprovacao_ef_6_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 6º ano
+    taxa_aprovacao_ef_7_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 7º ano
+    taxa_aprovacao_ef_8_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 8º ano
+    taxa_aprovacao_ef_9_ano                  FLOAT      Taxa de Aprovação - Ensino Fundamental 9º ano
+    taxa_aprovacao_em                        FLOAT      Taxa de Aprovação - Ensino Médio
+    taxa_aprovacao_em_1_ano                  FLOAT      Taxa de Aprovação - Ensino Médio 1º ano
+    taxa_aprovacao_em_2_ano                  FLOAT      Taxa de Aprovação - Ensino Médio 2º ano
+    taxa_aprovacao_em_3_ano                  FLOAT      Taxa de Aprovação - Ensino Médio 3º ano
+    taxa_aprovacao_em_4_ano                  FLOAT      Taxa de Aprovação - Ensino Médio 4º ano
+    taxa_aprovacao_em_nao_seriado            FLOAT      Taxa de Aprovação - Ensino Médio Não Seriado
+    taxa_reprovacao_ef                       FLOAT      Taxa de Reprovação - Ensino Fundamental
+    taxa_reprovacao_ef_anos_iniciais         FLOAT      Taxa de Reprovação - Ensino Fundamental Anos Iniciais
+    taxa_reprovacao_ef_anos_finais           FLOAT      Taxa de Reprovação - Ensino Fundamental Anos Finais
+    taxa_reprovacao_ef_1_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 1º ano
+    taxa_reprovacao_ef_2_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 2º ano
+    taxa_reprovacao_ef_3_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 3º ano
+    taxa_reprovacao_ef_4_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 4º ano
+    taxa_reprovacao_ef_5_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 5º ano
+    taxa_reprovacao_ef_6_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 6º ano
+    taxa_reprovacao_ef_7_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 7º ano
+    taxa_reprovacao_ef_8_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 8º ano
+    taxa_reprovacao_ef_9_ano                 FLOAT      Taxa de Reprovação - Ensino Fundamental 9º ano
+    taxa_reprovacao_em                       FLOAT      Taxa de Reprovação - Ensino Médio
+    taxa_reprovacao_em_1_ano                 FLOAT      Taxa de Reprovação - Ensino Médio 1º ano
+    taxa_reprovacao_em_2_ano                 FLOAT      Taxa de Reprovação - Ensino Médio 2º ano
+    taxa_reprovacao_em_3_ano                 FLOAT      Taxa de Reprovação - Ensino Médio 3º ano
+    taxa_reprovacao_em_4_ano                 FLOAT      Taxa de Reprovação - Ensino Médio 4º ano
+    taxa_reprovacao_em_nao_seriado           FLOAT      Taxa de Reprovação - Ensino Médio Não Seriado
+    taxa_abandono_ef                         FLOAT      Taxa de Abandono - Ensino Fundamental
+    taxa_abandono_ef_anos_iniciais           FLOAT      Taxa de Abandono - Ensino Fundamental Anos Iniciais
+    taxa_abandono_ef_anos_finais             FLOAT      Taxa de Abandono - Ensino Fundamental Anos Finais
+    taxa_abandono_ef_1_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 1º ano
+    taxa_abandono_ef_2_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 2º ano
+    taxa_abandono_ef_3_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 3º ano
+    taxa_abandono_ef_4_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 4º ano
+    taxa_abandono_ef_5_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 5º ano
+    taxa_abandono_ef_6_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 6º ano
+    taxa_abandono_ef_7_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 7º ano
+    taxa_abandono_ef_8_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 8º ano
+    taxa_abandono_ef_9_ano                   FLOAT      Taxa de Abandono - Ensino Fundamental 9º ano
+    taxa_abandono_em                         FLOAT      Taxa de Abandono - Ensino Médio
+    taxa_abandono_em_1_ano                   FLOAT      Taxa de Abandono - Ensino Médio 1º ano
+    taxa_abandono_em_2_ano                   FLOAT      Taxa de Abandono - Ensino Médio 2º ano
+    taxa_abandono_em_3_ano                   FLOAT      Taxa de Abandono - Ensino Médio 3º ano
+    taxa_abandono_em_4_ano                   FLOAT      Taxa de Abandono - Ensino Médio 4º ano
+    taxa_abandono_em_nao_seriado             FLOAT      Taxa de Abandono - Ensino Médio Não seriado
+    tnr_ef                                   FLOAT      Taxa de Não Resposta - Ensino Fundamental
+    tnr_ef_anos_iniciais                     FLOAT      Taxa de Não Resposta - Ensino Fundamental Anos Iniciais
+    tnr_ef_anos_finais                       FLOAT      Taxa de Não Resposta - Ensino Fundamental Anos Finais
+    tnr_ef_1_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 1º ano
+    tnr_ef_2_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 2º ano
+    tnr_ef_3_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 3º ano
+    tnr_ef_4_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 4º ano
+    tnr_ef_5_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 5º ano
+    tnr_ef_6_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 6º ano
+    tnr_ef_7_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 7º ano
+    tnr_ef_8_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 8º ano
+    tnr_ef_9_ano                             FLOAT      Taxa de Não Resposta - Ensino Fundamental 9º ano
+    tnr_em                                   FLOAT      Taxa de Não Resposta - Ensino Médio
+    tnr_em_1_ano                             FLOAT      Taxa de Não Resposta - Ensino Médio 1º ano
+    tnr_em_2_ano                             FLOAT      Taxa de Não Resposta - Ensino Médio 2º ano
+    tnr_em_3_ano                             FLOAT      Taxa de Não Resposta - Ensino Médio 3º ano
+    tnr_em_4_ano                             FLOAT      Taxa de Não Resposta - Ensino Médio 4º ano
+    tnr_em_nao_seriado                       FLOAT      Taxa de Não Resposta - Ensino Médio Não Seriado
+    dsu_ei                                   FLOAT      Percentual de Docentes com Curso Superior - Educação Infantil
+    dsu_ei_creche                            FLOAT      Percentual de Docentes com Curso Superior - Educação Infantil Creche
+    dsu_ei_pre_escola                        FLOAT      Percentual de Docentes com Curso Superior - Educação Infantil Pré-escola
+    dsu_ef                                   FLOAT      Percentual de Docentes com Curso Superior - Ensino Fundamental
+    dsu_ef_anos_iniciais                     FLOAT      Percentual de Docentes com Curso Superior - Ensino Fundamental Anos Iniciais
+    dsu_ef_anos_finais                       FLOAT      Percentual de Docentes com Curso Superior - Ensino Fundamental Anos Finais
+    dsu_em                                   FLOAT      Percentual de Docentes com Curso Superior - Ensino Médio
+    dsu_ep                                   FLOAT      Percentual de Docentes com Curso Superior - Educação Profissional
+    dsu_eja                                  FLOAT      Percentual de Docentes com Curso Superior - Educação Jovens Adultos
+    dsu_ee                                   FLOAT      Percentual de Docentes com Curso Superior - Educação Especial
+    afd_ei_grupo_1                           FLOAT      Adequação da Formação Docente - Educação Infantil Grupo 1
+    afd_ei_grupo_2                           FLOAT      Adequação da Formação Docente - Educação Infantil Grupo 2
+    afd_ei_grupo_3                           FLOAT      Adequação da Formação Docente - Educação Infantil Grupo 3
+    afd_ei_grupo_4                           FLOAT      Adequação da Formação Docente - Educação Infantil Grupo 4
+    afd_ei_grupo_5                           FLOAT      Adequação da Formação Docente - Educação Infantil Grupo 5
+    afd_ef_grupo_1                           FLOAT      Adequação da Formação Docente - Ensino Fundamental Grupo 1
+    afd_ef_grupo_2                           FLOAT      Adequação da Formação Docente - Ensino Fundamental Grupo 2
+    afd_ef_grupo_3                           FLOAT      Adequação da Formação Docente - Ensino Fundamental Grupo 3
+    afd_ef_grupo_4                           FLOAT      Adequação da Formação Docente - Ensino Fundamental Grupo 4
+    afd_ef_grupo_5                           FLOAT      Adequação da Formação Docente - Ensino Fundamental Grupo 5
+    afd_ef_anos_iniciais_grupo_1             FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Iniciais Grupo 1
+    afd_ef_anos_iniciais_grupo_2             FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Iniciais Grupo 2
+    afd_ef_anos_iniciais_grupo_3             FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Iniciais Grupo 3
+    afd_ef_anos_iniciais_grupo_4             FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Iniciais Grupo 4
+    afd_ef_anos_iniciais_grupo_5             FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Iniciais Grupo 5
+    afd_ef_anos_finais_grupo_1               FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Finais Grupo 1
+    afd_ef_anos_finais_grupo_2               FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Finais Grupo 2
+    afd_ef_anos_finais_grupo_3               FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Finais Grupo 3
+    afd_ef_anos_finais_grupo_4               FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Finais Grupo 4
+    afd_ef_anos_finais_grupo_5               FLOAT      Adequação da Formação Docente - Ensino Fundamental Anos Finais Grupo 5
+    afd_em_grupo_1                           FLOAT      Adequação da Formação Docente - Ensino Médio Grupo 1
+    afd_em_grupo_2                           FLOAT      Adequação da Formação Docente - Ensino Médio Grupo 2
+    afd_em_grupo_3                           FLOAT      Adequação da Formação Docente - Ensino Médio Grupo 3
+    afd_em_grupo_4                           FLOAT      Adequação da Formação Docente - Ensino Médio Grupo 4
+    afd_em_grupo_5                           FLOAT      Adequação da Formação Docente - Ensino Médio Grupo 5
+    afd_eja_fundamental_grupo_1              FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Fundamental Grupo 1
+    afd_eja_fundamental_grupo_2              FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Fundamental Grupo 2
+    afd_eja_fundamental_grupo_3              FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Fundamental Grupo 3
+    afd_eja_fundamental_grupo_4              FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Fundamental Grupo 4
+    afd_eja_fundamental_grupo_5              FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Fundamental Grupo 5
+    afd_eja_medio_grupo_1                    FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Médio Grupo 1
+    afd_eja_medio_grupo_2                    FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Médio Grupo 2
+    afd_eja_medio_grupo_3                    FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Médio Grupo 3
+    afd_eja_medio_grupo_4                    FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Médio Grupo 4
+    afd_eja_medio_grupo_5                    FLOAT      Adequação da Formação Docente - Educação Jovens Adultos - Ensino Médio Grupo 5
+    ird_baixa_regularidade                   FLOAT      Regularidade do Corpo Docente - Baixa Regularidade
+    ird_media_baixa                          FLOAT      Regularidade do Corpo Docente - Média a Baixa Regularidade
+    ird_media_alta                           FLOAT      Regularidade do Corpo Docente - Média a Alta Regularidade
+    ird_alta                                 FLOAT      Regularidade do Corpo Docente - Alta Regularidade
+    ied_ef_nivel_1                           FLOAT      Esforço Docente - Ensino Fundamental Nível 1
+    ied_ef_nivel_2                           FLOAT      Esforço Docente - Ensino Fundamental Nível 2
+    ied_ef_nivel_3                           FLOAT      Esforço Docente - Ensino Fundamental Nível 3
+    ied_ef_nivel_4                           FLOAT      Esforço Docente - Ensino Fundamental Nível 4
+    ied_ef_nivel_5                           FLOAT      Esforço Docente - Ensino Fundamental Nível 5
+    ied_ef_nivel_6                           FLOAT      Esforço Docente - Ensino Fundamental Nível 6
+    ied_ef_anos_iniciais_nivel_1             FLOAT      Esforço Docente - Ensino Fundamental Anos Iniciais Nível 1
+    ied_ef_anos_iniciais_nivel_2             FLOAT      Esforço Docente - Ensino Fundamental Anos Iniciais Nível 2
+    ied_ef_anos_iniciais_nivel_3             FLOAT      Esforço Docente - Ensino Fundamental Anos Iniciais Nível 3
+    ied_ef_anos_iniciais_nivel_4             FLOAT      Esforço Docente - Ensino Fundamental Anos Iniciais Nível 4
+    ied_ef_anos_iniciais_nivel_5             FLOAT      Esforço Docente - Ensino Fundamental Anos Iniciais Nível 5
+    ied_ef_anos_iniciais_nivel_6             FLOAT      Esforço Docente - Ensino Fundamental Anos Iniciais Nível 6
+    ied_ef_anos_finais_nivel_1               FLOAT      Esforço Docente - Ensino Fundamental Anos Finais Nível 1
+    ied_ef_anos_finais_nivel_2               FLOAT      Esforço Docente - Ensino Fundamental Anos Finais Nível 2
+    ied_ef_anos_finais_nivel_3               FLOAT      Esforço Docente - Ensino Fundamental Anos Finais Nível 3
+    ied_ef_anos_finais_nivel_4               FLOAT      Esforço Docente - Ensino Fundamental Anos Finais Nível 4
+    ied_ef_anos_finais_nivel_5               FLOAT      Esforço Docente - Ensino Fundamental Anos Finais Nível 5
+    ied_ef_anos_finais_nivel_6               FLOAT      Esforço Docente - Ensino Fundamental Anos Finais Nível 6
+    ied_em_nivel_1                           FLOAT      Esforço Docente - Ensino Médio Nível 1
+    ied_em_nivel_2                           FLOAT      Esforço Docente - Ensino Médio Nível 2
+    ied_em_nivel_3                           FLOAT      Esforço Docente - Ensino Médio Nível 3
+    ied_em_nivel_4                           FLOAT      Esforço Docente - Ensino Médio Nível 4
+    ied_em_nivel_5                           FLOAT      Esforço Docente - Ensino Médio Nível 5
+    ied_em_nivel_6                           FLOAT      Esforço Docente - Ensino Médio Nível 6
+    icg_nivel_1                              FLOAT      Complexidade de Gestão da Escola Nível 1
+    icg_nivel_2                              FLOAT      Complexidade de Gestão da Escola Nível 2
+    icg_nivel_3                              FLOAT      Complexidade de Gestão da Escola Nível 3
+    icg_nivel_4                              FLOAT      Complexidade de Gestão da Escola Nível 4
+    icg_nivel_5                              FLOAT      Complexidade de Gestão da Escola Nível 5
+    icg_nivel_6                              FLOAT      Complexidade de Gestão da Escola Nível 6
+
+  Cobertura de uf:
+ ano_min  ano_max  anos  linhas
+    2006     2024    19    9021
+
+  13 colunas em basedosdados.br_inep_indicadores_educacionais.uf_remuneracao_docentes (linhas: 1944; tamanho: 0.00 GB)
+    ano                                      INTEGER    Ano
+    sigla_uf                                 STRING     Sigla Unidade da Federação
+    rede                                     STRING     Rede escolar
+    escolaridade                             STRING     Escolaridade do docente
+    numero_docentes                          INTEGER    Número de docentes - Censo Escolar
+    prop_docentes_rais                       FLOAT      Porcentagem de docentes localizados na RAIS
+    rem_bruta_rais_1_quartil                 FLOAT      Remuneração Bruta em R$ - 1º quartil
+    rem_bruta_rais_mediana                   FLOAT      Remuneração Bruta em R$ - Mediana
+    rem_bruta_rais_media                     FLOAT      Remuneração Bruta em R$ - Média
+    rem_bruta_rais_3_quartil                 FLOAT      Remuneração Bruta em R$ - 3º quartil
+    rem_bruta_rais_desvio_padrao             FLOAT      Remuneração Bruta em R$ - Desvio Padrão
+    carga_horaria_media_semanal              FLOAT      Carga horária média semanal
+    rem_media_40_horas_semanais              FLOAT      Remuneração média padronizada para 40h semanais em R$
+
+  Cobertura de uf_remuneracao_docentes:
+ ano_min  ano_max  anos  linhas
+    2014     2021     8    1944
+
+  68 colunas em basedosdados.br_inep_indicadores_educacionais.uf_taxa_transicao (linhas: 2025; tamanho: 0.00 GB)
+    ano                                      INTEGER    Ano
+    sigla_uf                                 STRING     Sigla da Unidade da Federação
+    localizacao                              STRING     Localização
+    rede                                     STRING     Rede Escolar
+    taxa_promocao_ef                         FLOAT      Taxa de Promoção - Ensino Fundamental
+    taxa_promocao_ef_anos_iniciais           FLOAT      Taxa de Promoção - Ensino Fundamental Anos Iniciais
+    taxa_promocao_ef_anos_finais             FLOAT      Taxa de Promoção - Ensino Fundamental Anos Finais
+    taxa_promocao_ef_1_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 1º Ano
+    taxa_promocao_ef_2_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 2º Ano
+    taxa_promocao_ef_3_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 3º Ano
+    taxa_promocao_ef_4_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 4º Ano
+    taxa_promocao_ef_5_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 5º Ano
+    taxa_promocao_ef_6_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 6º Ano
+    taxa_promocao_ef_7_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 7º Ano
+    taxa_promocao_ef_8_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 8º Ano
+    taxa_promocao_ef_9_ano                   FLOAT      Taxa de Promoção - Ensino Fundamental 9º Ano
+    taxa_promocao_em                         FLOAT      Taxa de Promoção - Ensino Médio
+    taxa_promocao_em_1_ano                   FLOAT      Taxa de Promoção - Ensino Médio 1º Ano
+    taxa_promocao_em_2_ano                   FLOAT      Taxa de Promoção - Ensino Médio 2º Ano
+    taxa_promocao_em_3_ano                   FLOAT      Taxa de Promoção - Ensino Médio 3º Ano
+    taxa_repetencia_ef                       FLOAT      Taxa de Repetência - Ensino Fundamental
+    taxa_repetencia_ef_anos_iniciais         FLOAT      Taxa de Repetência - Ensino Fundamenta Anos Iniciais
+    taxa_repetencia_ef_anos_finais           FLOAT      Taxa de Repetência - Ensino Fundamenta Anos Finais
+    taxa_repetencia_ef_1_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 1º Ano
+    taxa_repetencia_ef_2_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 2º Ano
+    taxa_repetencia_ef_3_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 3º Ano
+    taxa_repetencia_ef_4_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 4º Ano
+    taxa_repetencia_ef_5_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 5º Ano
+    taxa_repetencia_ef_6_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 6º Ano
+    taxa_repetencia_ef_7_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 7º Ano
+    taxa_repetencia_ef_8_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 8º Ano
+    taxa_repetencia_ef_9_ano                 FLOAT      Taxa de Repetência - Ensino Fundamental 9º Ano
+    taxa_repetencia_em                       FLOAT      Taxa de Repetência - Ensino Médio
+    taxa_repetencia_em_1_ano                 FLOAT      Taxa de Repetência - Ensino Médio 1º Ano
+    taxa_repetencia_em_2_ano                 FLOAT      Taxa de Repetência - Ensino Médio 2º Ano
+    taxa_repetencia_em_3_ano                 FLOAT      Taxa de Repetência - Ensino Médio 3º Ano
+    taxa_evasao_ef                           FLOAT      Taxa de Evasão - Ensino Fundamental
+    taxa_evasao_ef_anos_iniciais             FLOAT      Taxa de Evasão - Ensino Fundamental Anos Iniciais
+    taxa_evasao_ef_anos_finais               FLOAT      Taxa de Evasão - Ensino Fundamental Anos Finais
+    taxa_evasao_ef_1_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 1º Ano
+    taxa_evasao_ef_2_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 2º Ano
+    taxa_evasao_ef_3_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 3º Ano
+    taxa_evasao_ef_4_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 4º Ano
+    taxa_evasao_ef_5_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 5º Ano
+    taxa_evasao_ef_6_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 6º Ano
+    taxa_evasao_ef_7_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 7º Ano
+    taxa_evasao_ef_8_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 8º Ano
+    taxa_evasao_ef_9_ano                     FLOAT      Taxa de Evasão - Ensino Fundamental 9º Ano
+    taxa_evasao_em                           FLOAT      Taxa de Evasão - Ensino Médio
+    taxa_evasao_em_1_ano                     FLOAT      Taxa de Evasão - Ensino Médio 1º Ano
+    taxa_evasao_em_2_ano                     FLOAT      Taxa de Evasão - Ensino Médio 2º Ano
+    taxa_evasao_em_3_ano                     FLOAT      Taxa de Evasão - Ensino Médio 3º Ano
+    taxa_migracao_eja_ef                     FLOAT      Taxa de Migração para o EJA - Ensino Fundamental
+    taxa_migracao_eja_ef_anos_iniciais       FLOAT      Taxa de Migração para o EJA - Ensino Fundamental Anos Iniciais
+    taxa_migracao_eja_ef_anos_finais         FLOAT      Taxa de Migração para o EJA - Ensino Fundamental Anos finais
+    taxa_migracao_eja_ef_1_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 1º Ano
+    taxa_migracao_eja_ef_2_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 2º Ano
+    taxa_migracao_eja_ef_3_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 3º Ano
+    taxa_migracao_eja_ef_4_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 4º Ano
+    taxa_migracao_eja_ef_5_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 5º Ano
+    taxa_migracao_eja_ef_6_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 6º Ano
+    taxa_migracao_eja_ef_7_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 7º Ano
+    taxa_migracao_eja_ef_8_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 8º Ano
+    taxa_migracao_eja_ef_9_ano               FLOAT      Taxa de Migração para o EJA - Ensino Fundamental 9º Ano
+    taxa_migracao_eja_em                     FLOAT      Taxa de Migração para o EJA - Ensino Médio
+    taxa_migracao_eja_em_1_ano               FLOAT      Taxa de Migração para o EJA - Ensino Médio 1º Ano
+    taxa_migracao_eja_em_2_ano               FLOAT      Taxa de Migração para o EJA - Ensino Médio 2º Ano
+    taxa_migracao_eja_em_3_ano               FLOAT      Taxa de Migração para o EJA - Ensino Médio 3º Ano
+
+  Cobertura de uf_taxa_transicao:
+ ano_min  ano_max  anos  linhas
+    2008     2022    15    2025
+
+==============================================================================
+PARTE D — IBGE/SIDRA: analfabetismo e esperança de vida por UF
+==============================================================================
+
+  125 tabelas candidatas (id | pesquisa | nome):
+      2075 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitacional (CALSAV-
+      2076 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitacional (CALCOV-
+      2077 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitacional (CALSAV-
+      2078 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas responsáveis pelos domicílios particulares por indicador de situação habitacional (CALCOV-M), segundo 
+      2082 | Censo Comum do Mercosul, Bolívia e Chile | População de 5 anos ou mais de idade por grupos de anos de estudo, segundo o sexo e grupos de idade
+      2083 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas de 5 anos ou mais de idade, que frequentavam escola por grupos de anos de estudo, segundo o sexo e gru
+      2084 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas de 19 anos ou mais de idade por anos de estudo, segundo o sexo e idade
+      2085 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas de 19 anos ou mais de idade por anos de estudo, segundo o sexo e grupos de idade
+      2091 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas de 15 anos ou mais de idade, ocupadas na semana de referência por posição na ocupação, segundo o sexo 
+      2092 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas de 15 anos ou mais de idade, ocupadas na semana de referência por posição na ocupação, segundo o sexo 
+      2733 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitacional (CALVIV-
+      2734 | Censo Comum do Mercosul, Bolívia e Chile | Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitacional (CALVIV-
+     10062 | Censo Demográfico                        | Número médio de anos de estudo das pessoas com 11 anos ou mais de idade, segundo os grupos de idade, o sexo e 
+     10072 | Censo Demográfico                        | Número médio de anos de estudo das pessoas indígenas com 11 anos ou mais de idade, segundo os grupos de idade 
+     10135 | Censo Demográfico                        | Taxa de analfabetismo das pessoas de 15 anos ou mais de idade por grupo de idade, cor ou raça, sexo e existênc
+     10164 | Censo Demográfico                        | Taxa de analfabetismo das pessoas indígenas de 15 anos ou mais de idade por grupo de idade, sexo e existência 
+       142 | Censo Demográfico                        | Pessoas de 5 anos ou mais por grupos de idade, anos de estudo, sexo e situação
+       143 | Censo Demográfico                        | Pessoas de 5 anos ou mais por grupos de idade, anos de estudo, cor ou raça e sexo
+       146 | Censo Demográfico                        | Pessoas de 10 anos ou mais de idade por grupos de anos de estudo
+      1468 | Censo Demográfico                        | Domicílios particulares permanentes por número de moradores e anos de estudo da pessoa responsável pelo domicí
+      1472 | Censo Demográfico                        | Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação, sexo e an
+      1474 | Censo Demográfico                        | Domicílios particulares permanentes por situação, classes de rendimento nominal mensal e anos de estudo da pes
+      1475 | Censo Demográfico                        | Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e tipo d
+      1476 | Censo Demográfico                        | Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e condiç
+      1477 | Censo Demográfico                        | Domicílios particulares permanentes próprios por grupos de anos de estudo da pessoa responsável pelo domicílio
+      1478 | Censo Demográfico                        | Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e abaste
+      1479 | Censo Demográfico                        | Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e tipo d
+      1480 | Censo Demográfico                        | Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e número
+      1481 | Censo Demográfico                        | Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e destin
+      1491 | Censo Demográfico                        | Pessoas responsáveis pelos domicílios particulares permanentes por sexo, grupos de anos de estudo e grupos de 
+      1492 | Censo Demográfico                        | Pessoas responsáveis pelos domicílios particulares permanentes por sexo, grupos de anos de estudo e classes de
+      1493 | Censo Demográfico                        | Pessoas responsáveis pelos domicílios particulares permanentes por situação, sexo, grupos de idade e anos de e
+       164 | Censo Demográfico                        | Chefes de domicílios particulares permanentes por sexo, anos de estudo e grupos de idade a partir dos 10 anos
+      1974 | Censo Demográfico                        | Pessoas de 5 anos ou mais de idade por grupos de anos de estudo, sexo e grupos de idade
+      1990 | Censo Demográfico                        | Pessoas de 10 anos ou mais de idade ocupadas na semana de referência por grupos de anos de estudo, sexo e posi
+      2097 | Censo Demográfico                        | Pessoas de 15 anos ou mais de idade por cor ou raça, sexo e anos de estudo
+      2106 | Censo Demográfico                        | Pessoas de 15 anos ou mais de idade por religião, sexo e grupos de anos de estudo
+      2115 | Censo Demográfico                        | Pessoas de 15 anos ou mais de idade, portadoras ou não de deficiência por sexo e anos de estudo
+      2196 | Censo Demográfico                        | Pessoas de 5 anos ou mais de idade que não residiam na unidade da federação em 31.07.1995 por grupos de anos d
+      2439 | Censo Demográfico                        | Famílias residentes em domicílios particulares por número de componentes das famílias e anos de estudo da pess
+
+    Tabela 2075: Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitaciona
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 628=Pessoas responsáveis pelos domicílios particulares; 1000628=Pessoas responsáveis pelos domicílios particulares
+
+    Tabela 2076: Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitaciona
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 946=Pessoas responsáveis pelos domicílios particulares; 1000946=Pessoas responsáveis pelos domicílios particulares
+
+    Tabela 2077: Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitaciona
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 628=Pessoas responsáveis pelos domicílios particulares; 1000628=Pessoas responsáveis pelos domicílios particulares
+
+    Tabela 2078: Pessoas responsáveis pelos domicílios particulares por indicador de situação habitacional (CALCOV-M)
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 946=Pessoas responsáveis pelos domicílios particulares; 1000946=Pessoas responsáveis pelos domicílios particulares
+
+    Tabela 2082: População de 5 anos ou mais de idade por grupos de anos de estudo, segundo o sexo e grupos de idade
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 947=População de 5 anos ou mais de idade; 1000947=População de 5 anos ou mais de idade - percentual 
+
+    Tabela 2083: Pessoas de 5 anos ou mais de idade, que frequentavam escola por grupos de anos de estudo, segundo o 
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 1138=Pessoas de 5 anos ou mais de idade que frequentava; 1001138=Pessoas de 5 anos ou mais de idade que frequentava
+
+    Tabela 2084: Pessoas de 19 anos ou mais de idade por anos de estudo, segundo o sexo e idade
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 948=Pessoas de 19 anos ou mais de idade; 1000948=Pessoas de 19 anos ou mais de idade - percentual d
+
+    Tabela 2085: Pessoas de 19 anos ou mais de idade por anos de estudo, segundo o sexo e grupos de idade
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 948=Pessoas de 19 anos ou mais de idade; 1000948=Pessoas de 19 anos ou mais de idade - percentual d
+
+    Tabela 2091: Pessoas de 15 anos ou mais de idade, ocupadas na semana de referência por posição na ocupação, segun
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 1139=Pessoas de 15 anos ou mais de idade, ocupadas na s; 1001139=Pessoas de 15 anos ou mais de idade, ocupadas na s
+
+    Tabela 2092: Pessoas de 15 anos ou mais de idade, ocupadas na semana de referência por posição na ocupação, segun
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 1139=Pessoas de 15 anos ou mais de idade, ocupadas na s; 1001139=Pessoas de 15 anos ou mais de idade, ocupadas na s
+    Tabela 2733: erro ao ler metadados (ReadTimeout)
+
+    Tabela 2734: Pessoas responsáveis pelos domicílios particulares permanentes por indicador de situação habitaciona
+      periodicidade: anual; UF (N3): NÃO; períodos: 2000 a 2000 (1)
+      variáveis: 628=Pessoas responsáveis pelos domicílios particulares; 1000628=Pessoas responsáveis pelos domicílios particulares
+
+    Tabela 10062: Número médio de anos de estudo das pessoas com 11 anos ou mais de idade, segundo os grupos de idade,
+      periodicidade: anual; UF (N3): sim; períodos: 2022 a 2022 (1)
+      variáveis: 13285=Número médio de anos de estudo das pessoas de 11 a
+
+    Tabela 10072: Número médio de anos de estudo das pessoas indígenas com 11 anos ou mais de idade, segundo os grupos
+      periodicidade: anual; UF (N3): sim; períodos: 2022 a 2022 (1)
+      variáveis: 13293=Número médio de anos de estudo das pessoas indígen
+
+    Tabela 10135: Taxa de analfabetismo das pessoas de 15 anos ou mais de idade por grupo de idade, cor ou raça, sexo 
+      periodicidade: anual; UF (N3): sim; períodos: 2022 a 2022 (1)
+      variáveis: 10267=Taxa de analfabetismo das pessoas de 15 anos ou ma
+
+    Tabela 10164: Taxa de analfabetismo das pessoas indígenas de 15 anos ou mais de idade por grupo de idade, sexo e e
+      periodicidade: anual; UF (N3): sim; períodos: 2022 a 2022 (1)
+      variáveis: 13390=Taxa de analfabetismo das pessoas indígenas de 15 
+
+    Tabela 142: Pessoas de 5 anos ou mais por grupos de idade, anos de estudo, sexo e situação
+      periodicidade: anual; UF (N3): sim; períodos: 1991 a 1991 (1)
+      variáveis: 138=Pessoas de 5 anos ou mais de idade; 1000138=Pessoas de 5 anos ou mais de idade - percentual do
+
+    Tabela 143: Pessoas de 5 anos ou mais por grupos de idade, anos de estudo, cor ou raça e sexo
+      periodicidade: anual; UF (N3): sim; períodos: 1991 a 1991 (1)
+      variáveis: 138=Pessoas de 5 anos ou mais de idade; 1000138=Pessoas de 5 anos ou mais de idade - percentual do
+
+    Tabela 146: Pessoas de 10 anos ou mais de idade por grupos de anos de estudo
+      periodicidade: anual; UF (N3): sim; períodos: 1991 a 2000 (2)
+      variáveis: 140=Pessoas de 10 anos ou mais de idade; 1000140=Pessoas de 10 anos ou mais de idade - percentual d
+
+    Tabela 1468: Domicílios particulares permanentes por número de moradores e anos de estudo da pessoa responsável p
+      periodicidade: anual; UF (N3): sim; períodos: 2000 a 2000 (1)
+      variáveis: 96=Domicílios particulares permanentes; 1000096=Domicílios particulares permanentes - percentual d
+
+    Tabela 1472: Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação,
+      periodicidade: anual; UF (N3): sim; períodos: 2000 a 2000 (1)
+      variáveis: 96=Domicílios particulares permanentes; 1000096=Domicílios particulares permanentes - percentual d; 137=Moradores em domicílios particulares permanentes; 1000137=Moradores em domicílios particulares permanentes -
+
+    Tabela 1474: Domicílios particulares permanentes por situação, classes de rendimento nominal mensal e anos de est
+      periodicidade: anual; UF (N3): sim; períodos: 2000 a 2000 (1)
+      variáveis: 96=Domicílios particulares permanentes; 1000096=Domicílios particulares permanentes - percentual d
+
+    Tabela 1475: Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicíli
+      periodicidade: anual; UF (N3): sim; períodos: 2000 a 2000 (1)
+      variáveis: 96=Domicílios particulares permanentes; 1000096=Domicílios particulares permanentes - percentual d
+
+    Tabela 1476: Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicíli
+      periodicidade: anual; UF (N3): sim; períodos: 2000 a 2000 (1)
+      variáveis: 96=Domicílios particulares permanentes; 1000096=Domicílios particulares permanentes - percentual d
+
+    Tabela 1477: Domicílios particulares permanentes próprios por grupos de anos de estudo da pessoa responsável pelo
+      periodicidade: anual; UF (N3): sim; períodos: 2000 a 2000 (1)
+      variáveis: 627=Domicílios particulares permanentes próprios; 1000627=Domicílios particulares permanentes próprios - per

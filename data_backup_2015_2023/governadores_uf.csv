@@ -1,0 +1,111 @@
+ano_eleicao,sigla_uf,nome_candidato,sigla_partido,requer_revisao_manual,inicio_mandato,fim_mandato
+2010,AC,Sebastião Afonso Viana Macedo Neves,PT,False,2011-01-01,2014-12-31
+2010,AL,Teotonio Brandao Vilela Filho,PSDB,False,2011-01-01,2014-12-31
+2010,AM,Omar Jose Abdel Aziz,PMN,False,2011-01-01,2014-12-31
+2010,AP,Carlos Camilo Goes Capiberibe,PSB,False,2011-01-01,2014-12-31
+2010,BA,Jaques Wagner,PT,False,2011-01-01,2014-12-31
+2010,CE,Cid Ferreira Gomes,PSB,False,2011-01-01,2014-12-31
+2010,DF,Agnelo Santos Queiroz Filho,PT,False,2011-01-01,2014-12-31
+2010,ES,José Renato Casagrande,PSB,False,2011-01-01,2014-12-31
+2010,GO,Marconi Ferreira Perillo Júnior,PSDB,False,2011-01-01,2014-12-31
+2010,MA,Roseana Sarney Murad,PMDB,False,2011-01-01,2014-12-31
+2010,MG,Antonio Augusto Junho Anastasia,PSDB,False,2011-01-01,2014-12-31
+2010,MS,Andre Puccinelli,PMDB,False,2011-01-01,2014-12-31
+2010,MT,Silval Da Cunha Barbosa,PMDB,False,2011-01-01,2014-12-31
+2010,PA,Simão Robson Oliveira Jatene,PSDB,False,2011-01-01,2014-12-31
+2010,PB,Ricardo Vieira Coutinho,PSB,False,2011-01-01,2014-12-31
+2010,PE,Eduardo Henrique Accioly Campos,PSB,False,2011-01-01,2014-12-31
+2010,PI,Wilson Nunes Martins,PSB,False,2011-01-01,2014-12-31
+2010,PR,Carlos Alberto Richa,PSDB,False,2011-01-01,2014-12-31
+2010,RJ,Sergio De Oliveira Cabral Santos Filho,PMDB,False,2011-01-01,2014-12-31
+2010,RN,Rosalba Ciarlini Rosado,DEM,False,2011-01-01,2014-12-31
+2010,RO,Confucio Aires De Moura,PMDB,False,2011-01-01,2014-12-31
+2010,RR,Jose De Anchieta Junior,PSDB,False,2011-01-01,2014-12-31
+2010,RS,Tarso Fernando Herz Genro,PT,False,2011-01-01,2014-12-31
+2010,SC,João Raimundo Colombo,DEM,False,2011-01-01,2014-12-31
+2010,SE,Marcelo Deda Chagas,PT,False,2011-01-01,2014-12-31
+2010,SP,Geraldo Jose Rodrigues Alckmin Filho,PSDB,False,2011-01-01,2014-12-31
+2010,TO,José Wilson Siqueira Campos,PSDB,False,2011-01-01,2014-12-31
+2014,AC,Sebastião Afonso Viana Macedo Neves,PT,False,2015-01-01,2018-12-31
+2014,AL,Jose Renan Vasconcelos Calheiros Filho,PMDB,False,2015-01-01,2018-12-31
+2014,AM,Amazonino Armando Mendes,PDT,True,,
+2014,AM,José Melo De Oliveira,PROS,True,,
+2014,AP,Antônio Waldez Góes Da Silva,PDT,False,2015-01-01,2018-12-31
+2014,BA,Rui Costa Dos Santos,PT,False,2015-01-01,2018-12-31
+2014,CE,Camilo Sobreira De Santana,PT,False,2015-01-01,2018-12-31
+2014,DF,Rodrigo Sobral Rollemberg,PSB,False,2015-01-01,2018-12-31
+2014,ES,Paulo Cesar Hartung Gomes,PMDB,False,2015-01-01,2018-12-31
+2014,GO,Marconi Ferreira Perillo Junior,PSDB,False,2015-01-01,2018-12-31
+2014,MA,Flavio Dino De Castro E Costa,PC do B,False,2015-01-01,2018-12-31
+2014,MG,Fernando Damata Pimentel,PT,False,2015-01-01,2018-12-31
+2014,MS,Reinaldo Azambuja Silva,PSDB,False,2015-01-01,2018-12-31
+2014,MT,José Pedro Gonçalves Taques,PDT,False,2015-01-01,2018-12-31
+2014,PA,Simão Robison Oliveira Jatene,PSDB,False,2015-01-01,2018-12-31
+2014,PB,Ricardo Vieira Coutinho,PSB,False,2015-01-01,2018-12-31
+2014,PE,Paulo Henrique Saraiva Câmara,PSB,False,2015-01-01,2018-12-31
+2014,PI,José Wellington Barroso De Araújo Dias,PT,False,2015-01-01,2018-12-31
+2014,PR,Carlos Alberto Richa,PSDB,False,2015-01-01,2018-12-31
+2014,RJ,Luiz Fernando De Souza,PMDB,False,2015-01-01,2018-12-31
+2014,RN,Robinson Mesquita De Faria,PSD,False,2015-01-01,2018-12-31
+2014,RO,Confucio Aires Moura,PMDB,False,2015-01-01,2018-12-31
+2014,RR,Maria Suely Silva Campos,PP,False,2015-01-01,2018-12-31
+2014,RS,José Ivo Sartori,PMDB,False,2015-01-01,2018-12-31
+2014,SC,João Raimundo Colombo,PSD,False,2015-01-01,2018-12-31
+2014,SE,Jackson Barreto De Lima,PMDB,False,2015-01-01,2018-12-31
+2014,SP,Geraldo Jose Rodrigues Alckmin Filho,PSDB,False,2015-01-01,2018-12-31
+2014,TO,Marcelo De Carvalho Miranda,PMDB,True,,
+2014,TO,Mauro Carlesse,PHS,True,,
+2018,AC,Gladson De Lima Cameli,PP,False,2019-01-01,2022-12-31
+2018,AL,Jose Renan Vasconcelos Calheiros Filho,MDB,False,2019-01-01,2022-12-31
+2018,AM,Wilson Miranda Lima,PSC,False,2019-01-01,2022-12-31
+2018,AP,Antonio Waldez Góes Da Silva,PDT,False,2019-01-01,2022-12-31
+2018,BA,Rui Costa Dos Santos,PT,False,2019-01-01,2022-12-31
+2018,CE,Camilo Sobreira De Santana,PT,False,2019-01-01,2022-12-31
+2018,DF,Ibaneis Rocha Barros Junior,MDB,False,2019-01-01,2022-12-31
+2018,ES,Jose Renato Casagrande,PSB,False,2019-01-01,2022-12-31
+2018,GO,Ronaldo Ramos Caiado,DEM,False,2019-01-01,2022-12-31
+2018,MA,Flávio Dino De Castro E Costa,PC do B,False,2019-01-01,2022-12-31
+2018,MG,Romeu Zema Neto,NOVO,False,2019-01-01,2022-12-31
+2018,MS,Reinaldo Azambuja Silva,PSDB,False,2019-01-01,2022-12-31
+2018,MT,Mauro Mendes Ferreira,DEM,False,2019-01-01,2022-12-31
+2018,PA,Helder Zahluth Barbalho,MDB,False,2019-01-01,2022-12-31
+2018,PB,João Azevedo Lins Filho,PSB,False,2019-01-01,2022-12-31
+2018,PE,Paulo Henrique Saraiva Câmara,PSB,False,2019-01-01,2022-12-31
+2018,PI,José Wellington Barroso De Araújo Dias,PT,False,2019-01-01,2022-12-31
+2018,PR,Carlos Roberto Massa Junior,PSD,False,2019-01-01,2022-12-31
+2018,RJ,Wilson José Witzel,PSC,False,2019-01-01,2022-12-31
+2018,RN,Maria De Fatima Bezerra,PT,False,2019-01-01,2022-12-31
+2018,RO,Marcos Jose Rocha Dos Santos,PSL,False,2019-01-01,2022-12-31
+2018,RR,Antonio Oliverio Garcia De Almeida,PSL,False,2019-01-01,2022-12-31
+2018,RS,Eduardo Figueiredo Cavalheiro Leite,PSDB,False,2019-01-01,2022-12-31
+2018,SC,Carlos Moisés Da Silva,PSL,False,2019-01-01,2022-12-31
+2018,SE,Belivaldo Chagas Silva,PSD,False,2019-01-01,2022-12-31
+2018,SP,João Agripino Da Costa Doria Junior,PSDB,False,2019-01-01,2022-12-31
+2018,TO,Mauro Carlesse,PHS,False,2019-01-01,2022-12-31
+2022,AC,Gladson De Lima Cameli,PP,False,2023-01-01,2026-12-31
+2022,AL,Paulo Suruagy Do Amaral Dantas,MDB,False,2023-01-01,2026-12-31
+2022,AM,Wilson Miranda Lima,UNIÃO,False,2023-01-01,2026-12-31
+2022,AP,Clécio Luís Vilhena Vieira,SOLIDARIEDADE,False,2023-01-01,2026-12-31
+2022,BA,Jerônimo Rodrigues Souza,PT,False,2023-01-01,2026-12-31
+2022,CE,Elmano De Freitas Da Costa,PT,False,2023-01-01,2026-12-31
+2022,DF,Ibaneis Rocha Barros Júnior,MDB,False,2023-01-01,2026-12-31
+2022,ES,José Renato Casagrande,PSB,False,2023-01-01,2026-12-31
+2022,GO,Ronaldo Ramos Caiado,UNIÃO,False,2023-01-01,2026-12-31
+2022,MA,Carlos Orleans Brandão Júnior,PSB,False,2023-01-01,2026-12-31
+2022,MG,Romeu Zema Neto,NOVO,False,2023-01-01,2026-12-31
+2022,MS,Eduardo Correa Riedel,PSDB,False,2023-01-01,2026-12-31
+2022,MT,Mauro Mendes Ferreira,UNIÃO,False,2023-01-01,2026-12-31
+2022,PA,Helder Zahluth Barbalho,MDB,False,2023-01-01,2026-12-31
+2022,PB,João Azevedo Lins Filho,PSB,False,2023-01-01,2026-12-31
+2022,PE,Raquel Teixeira Lyra Lucena,PSDB,False,2023-01-01,2026-12-31
+2022,PI,Rafael Tajra Fonteles,PT,False,2023-01-01,2026-12-31
+2022,PR,Carlos Roberto Massa Junior,PSD,False,2023-01-01,2026-12-31
+2022,RJ,Cláudio Bomfim De Castro E Silva,PL,False,2023-01-01,2026-12-31
+2022,RN,Maria De Fatima Bezerra,PT,False,2023-01-01,2026-12-31
+2022,RO,Marcos José Rocha Dos Santos,UNIÃO,False,2023-01-01,2026-12-31
+2022,RR,Antonio Oliverio Garcia De Almeida,PP,False,2023-01-01,2026-12-31
+2022,RS,Eduardo Figueiredo Cavalheiro Leite,PSDB,False,2023-01-01,2026-12-31
+2022,SC,Jorginho Dos Santos Mello,PL,False,2023-01-01,2026-12-31
+2022,SE,Fábio Cruz Mitidieri,PSD,False,2023-01-01,2026-12-31
+2022,SP,Tarcisio Gomes De Freitas,REPUBLICANOS,False,2023-01-01,2026-12-31
+2022,TO,Wanderlei Barbosa Castro,REPUBLICANOS,False,2023-01-01,2026-12-31

@@ -1,0 +1,57 @@
+
+fato_score: 3240 linhas (pct27_v1)
+
+Indicadores de pontuação por dimensão:
+  economia           4: pib_per_capita, gini, desocupacao, emprego_formal
+  educacao           2: ideb, analfabetismo
+  saneamento         2: saneamento_agua, saneamento_esgoto
+  saude              4: mortalidade_infantil, rmm_3anos, pct_maes_menores_20, pct_prenatal_7mais
+  seguranca          2: taxa_homicidios, mortes_transito
+  sustentabilidade   1: emissoes_per_capita_sem_mut
+
+Cobertura por dimensão (anos com nota; n_indicadores usados / possíveis):
+  economia           2004-2025 (22 anos); anos com todos os indicadores: 12; último completo: 2023
+  educacao           2005-2025 (15 anos); anos com todos os indicadores: 3; último completo: 2023
+  saneamento         2002-2022 (21 anos); anos com todos os indicadores: 21; último completo: 2022
+  saude              2004-2023 (20 anos); anos com todos os indicadores: 18; último completo: 2023
+  seguranca          2004-2023 (20 anos); anos com todos os indicadores: 20; último completo: 2023
+  sustentabilidade   2002-2023 (22 anos); anos com todos os indicadores: 22; último completo: 2023
+
+Melhores e piores 5 UFs por dimensão, no último ano com todos os indicadores:
+  economia           2023 | melhores: SC 93, MT 92, PR 84, RS 81, MS 80 | piores: MA 26, CE 26, BA 25, PB 14, PI 10
+  educacao           2023 | melhores: PR 88, GO 85, SP 82, ES 78, DF 70 | piores: BA 22, AL 20, SE 20, RN 13, PB 10
+  saneamento         2022 | melhores: DF 100, SP 94, PR 92, RJ 79, GO 79 | piores: MA 15, RO 8, AC 8, PA 8, AP 0
+  saude              2023 | melhores: SC 96, RS 90, SP 89, PR 86, DF 86 | piores: PA 20, MA 15, AP 12, AM 12, RR 4
+  seguranca          2023 | melhores: SP 94, DF 94, MG 79, AC 77, SC 77 | piores: TO 29, RR 27, BA 27, MT 25, RO 17
+  sustentabilidade   2023 | melhores: PE 100, AP 96, DF 92, CE 88, RN 85 | piores: AC 15, MS 12, TO 8, RO 4, MT 0
+
+Posição de cada UF por dimensão no último ano em comum (para ver o perfil dos estados):
+  (ano 2022; nota 0-100)
+id_dimensao  economia  educacao  saneamento  saude  seguranca  sustentabilidade
+AC                 29        35           8     34         67                15
+AL                 35         4          27     36         38                77
+AM                 38        52          33     12         48                62
+AP                 29        52           0     18         42                96
+BA                 24        31          54     47         31                54
+CE                 34        12          27     65         52                92
+DF                 61       100         100     85         92                88
+ES                 66        64          62     77         36                27
+GO                 70        69          79     45         44                19
+MA                 27        15          15     14         48                50
+MG                 71        64          73     82         81                38
+MS                 80        75          64     56         54                12
+MT                 89        52          65     40         29                 0
+PA                 38        38           8     19         36                23
+PB                 12         8          44     52         48                85
+PE                 28        23          54     66         42               100
+PI                 22         0          23     22         38                73
+PR                 81        75          92     86         50                42
+RJ                 47        94          79     55         77                58
+RN                 31        27          38     56         58                81
+RO                 76        52           8     33         10                 4
+RR                 35        81          60      6         17                35
+RS                 81        85          64     90         73                31
+SC                 95        94          58     93         73                46
+SE                 21        19          67     38         40                65
+SP                 75        88          94     90        100                69
+TO                 57        42          56     32         23                 8

@@ -1,0 +1,35 @@
+Validação dos códigos (compare o nome na API com o que o indicador deveria medir):
+  pib_per_capita_ppc                 NY.GDP.PCAP.PP.KD      nome na API: GDP per capita, PPP (constant 2021 international $)
+  gini                               SI.POV.GINI            nome na API: Gini index
+  desemprego                         SL.UEM.TOTL.ZS         nome na API: Unemployment, total (% of total labor force) (modeled ILO estimate)
+  inflacao                           FP.CPI.TOTL.ZG         nome na API: Inflation, consumer prices (annual %)
+  mortalidade_infantil               SP.DYN.IMRT.IN         nome na API: Mortality rate, infant (per 1,000 live births)
+  esperanca_vida                     SP.DYN.LE00.IN         nome na API: Life expectancy at birth, total (years)
+  gasto_saude_publico_pc_ppc         SH.XPD.GHED.PP.CD      nome na API: Domestic general government health expenditure per capita, PPP (current international $)
+  gasto_saude_publico_pib            SH.XPD.GHED.GD.ZS      nome na API: Domestic general government health expenditure (% of GDP)
+  gasto_educacao_pib                 SE.XPD.TOTL.GD.ZS      nome na API: Government expenditure on education, total (% of GDP)
+  homicidios                         VC.IHR.PSRC.P5         nome na API: Intentional homicides (per 100,000 people)
+  agua_basica                        SH.H2O.BASW.ZS         nome na API: People using at least basic drinking water services (% of population)
+  saneamento_basico                  SH.STA.BASS.ZS         nome na API: People using at least basic sanitation services (% of population)
+  emissoes_per_capita                EN.GHG.ALL.PC.CE.AR5   nome na API: Total greenhouse gas emissions excluding LULUCF per capita (t CO2e/capita)
+  gasto_educacao_pc_ppc              derivado de gasto_educacao_pib e pib_per_capita_ppc: 502 valores
+  gasto_educacao_pib: BRICS sem valor em 25 ano(s) (algum membro sem dado): [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009]...
+  homicidios: BRICS sem valor em 5 ano(s) (algum membro sem dado): [2000, 2001, 2021, 2022, 2023]
+  saneamento_basico: BRICS sem valor em 2 ano(s) (algum membro sem dado): [2000, 2001]
+  gasto_educacao_pc_ppc: BRICS sem valor em 25 ano(s) (algum membro sem dado): [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009]...
+
+Último ano com valor por série (Brasil | OCDE | UE | América Latina | BRICS | Mundo):
+  pib_per_capita_ppc                 BRA 2025: 20,024.7 | OED 2025: 54,615.5 | EUU 2025: 55,213.6 | LCN 2025: 20,292.8 | BRICS 2025: 18,625.5 | WLD 2025: 21,967.6
+  gini                               BRA 2024: 50.3 | OED -:  | EUU -:  | LCN -:  | BRICS -:  | WLD -: 
+  desemprego                         BRA 2025: 6.0 | OED 2025: 4.9 | EUU 2025: 5.9 | LCN 2025: 5.5 | BRICS 2025: 5.0 | WLD 2025: 4.8
+  inflacao                           BRA 2025: 5.0 | OED 2025: 2.8 | EUU 2025: 2.5 | LCN 2025: 2.3 | BRICS 2025: 1.9 | WLD 2025: 3.2
+  mortalidade_infantil               BRA 2024: 12.3 | OED 2024: 5.8 | EUU 2024: 3.2 | LCN 2024: 13.3 | BRICS 2024: 13.5 | WLD 2024: 27.7
+  esperanca_vida                     BRA 2024: 76.0 | OED 2024: 80.4 | EUU 2024: 81.6 | LCN 2024: 75.8 | BRICS 2024: 74.9 | WLD 2024: 73.5
+  gasto_saude_publico_pc_ppc         BRA 2023: 913.6 | OED 2023: 4,448.2 | EUU 2023: 4,309.7 | LCN 2023: 891.0 | BRICS 2023: 600.1 | WLD 2023: 1,142.1
+  gasto_saude_publico_pib            BRA 2023: 4.3 | OED 2023: 8.0 | EUU 2023: 7.4 | LCN 2023: 4.1 | BRICS 2023: 2.6 | WLD 2023: 6.1
+  gasto_educacao_pib                 BRA 2023: 5.7 | OED 2023: 5.0 | EUU 2023: 4.8 | LCN 2024: 3.8 | BRICS 2023: 4.2 | WLD 2024: 3.6
+  homicidios                         BRA 2023: 19.3 | OED 2015: 4.5 | EUU 2015: 1.0 | LCN 2023: 19.7 | BRICS 2020: 3.9 | WLD 2023: 5.2
+  agua_basica                        BRA 2024: 100.0 | OED 2024: 99.2 | EUU 2024: 99.1 | LCN 2024: 97.6 | BRICS 2024: 96.1 | WLD 2024: 91.5
+  saneamento_basico                  BRA 2024: 92.4 | OED 2024: 98.7 | EUU 2024: 98.5 | LCN 2024: 90.3 | BRICS 2024: 90.2 | WLD 2024: 82.2
+  emissoes_per_capita                BRA 2024: 6.1 | OED 2024: 10.2 | EUU 2024: 7.0 | LCN 2024: 5.3 | BRICS 2024: 7.4 | WLD 2024: 6.4
+  gasto_educacao_pc_ppc              BRA 2023: 1,083.8 | OED 2023: 2,677.1 | EUU 2023: 2,590.1 | LCN 2024: 763.1 | BRICS 2023: 704.8 | WLD 2024: 774.6

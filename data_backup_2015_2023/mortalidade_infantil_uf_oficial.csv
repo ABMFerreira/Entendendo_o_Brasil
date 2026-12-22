@@ -1,0 +1,244 @@
+ano,cod_uf,uf,taxa_mortalidade_infantil_oficial
+2015,12,Acre,17.63
+2015,27,Alagoas,20.86
+2015,16,Amapá,23.45
+2015,13,Amazonas,18.77
+2015,29,Bahia,18.11
+2015,23,Ceará,15.07
+2015,53,Distrito Federal,10.76
+2015,32,Espírito Santo,9.19
+2015,52,Goiás,15.35
+2015,21,Maranhão,22.37
+2015,51,Mato Grosso,17.3
+2015,50,Mato Grosso do Sul,14.48
+2015,31,Minas Gerais,11.41
+2015,41,Paraná,9.71
+2015,25,Paraíba,17.01
+2015,15,Pará,17.09
+2015,26,Pernambuco,13.26
+2015,22,Piauí,19.72
+2015,24,Rio Grande do Norte,15.34
+2015,43,Rio Grande do Sul,9.88
+2015,33,Rio de Janeiro,11.89
+2015,11,Rondônia,20.38
+2015,14,Roraima,17.39
+2015,42,Santa Catarina,9.49
+2015,28,Sergipe,17.02
+2015,35,São Paulo,10.16
+2015,17,Tocantins,16.32
+2016,12,Acre,16.95
+2016,27,Alagoas,19.53
+2016,16,Amapá,23.24
+2016,13,Amazonas,18.21
+2016,29,Bahia,17.35
+2016,23,Ceará,14.4
+2016,53,Distrito Federal,10.53
+2016,32,Espírito Santo,8.78
+2016,52,Goiás,14.93
+2016,21,Maranhão,21.3
+2016,51,Mato Grosso,16.89
+2016,50,Mato Grosso do Sul,14.04
+2016,31,Minas Gerais,10.9
+2016,41,Paraná,9.31
+2016,25,Paraíba,16.15
+2016,15,Pará,16.56
+2016,26,Pernambuco,12.66
+2016,22,Piauí,19.11
+2016,24,Rio Grande do Norte,14.65
+2016,43,Rio Grande do Sul,9.61
+2016,33,Rio de Janeiro,11.5
+2016,11,Rondônia,19.96
+2016,14,Roraima,17.2
+2016,42,Santa Catarina,9.19
+2016,28,Sergipe,16.19
+2016,35,São Paulo,9.85
+2016,17,Tocantins,15.82
+2017,12,Acre,16.34
+2017,27,Alagoas,18.34
+2017,16,Amapá,23.03
+2017,13,Amazonas,17.67
+2017,29,Bahia,16.64
+2017,23,Ceará,13.79
+2017,53,Distrito Federal,10.32
+2017,32,Espírito Santo,8.42
+2017,52,Goiás,14.52
+2017,21,Maranhão,20.32
+2017,51,Mato Grosso,16.49
+2017,50,Mato Grosso do Sul,13.62
+2017,31,Minas Gerais,10.42
+2017,41,Paraná,8.94
+2017,25,Paraíba,15.37
+2017,15,Pará,16.07
+2017,26,Pernambuco,12.14
+2017,22,Piauí,18.53
+2017,24,Rio Grande do Norte,14.05
+2017,43,Rio Grande do Sul,9.34
+2017,33,Rio de Janeiro,11.12
+2017,11,Rondônia,19.55
+2017,14,Roraima,17.02
+2017,42,Santa Catarina,8.9
+2017,28,Sergipe,15.43
+2017,35,São Paulo,9.56
+2017,17,Tocantins,15.34
+2018,12,Acre,15.78
+2018,27,Alagoas,17.29
+2018,16,Amapá,22.82
+2018,13,Amazonas,17.17
+2018,29,Bahia,16.01
+2018,23,Ceará,13.24
+2018,53,Distrito Federal,10.11
+2018,32,Espírito Santo,8.09
+2018,52,Goiás,14.14
+2018,21,Maranhão,19.41
+2018,51,Mato Grosso,16.12
+2018,50,Mato Grosso do Sul,13.23
+2018,31,Minas Gerais,9.98
+2018,41,Paraná,8.58
+2018,25,Paraíba,14.66
+2018,15,Pará,15.6
+2018,26,Pernambuco,11.72
+2018,22,Piauí,17.98
+2018,24,Rio Grande do Norte,13.53
+2018,43,Rio Grande do Sul,9.09
+2018,33,Rio de Janeiro,10.77
+2018,11,Rondônia,19.17
+2018,14,Roraima,16.84
+2018,42,Santa Catarina,8.62
+2018,28,Sergipe,14.75
+2018,35,São Paulo,9.28
+2018,17,Tocantins,14.91
+2019,12,Acre,15.27
+2019,27,Alagoas,16.37
+2019,16,Amapá,22.61
+2019,13,Amazonas,16.7
+2019,29,Bahia,15.43
+2019,23,Ceará,12.75
+2019,53,Distrito Federal,9.91
+2019,32,Espírito Santo,7.79
+2019,52,Goiás,13.76
+2019,21,Maranhão,18.58
+2019,51,Mato Grosso,15.75
+2019,50,Mato Grosso do Sul,12.86
+2019,31,Minas Gerais,9.56
+2019,41,Paraná,8.25
+2019,25,Paraíba,14.03
+2019,15,Pará,15.17
+2019,26,Pernambuco,11.37
+2019,22,Piauí,17.46
+2019,24,Rio Grande do Norte,13.07
+2019,43,Rio Grande do Sul,8.85
+2019,33,Rio de Janeiro,10.42
+2019,11,Rondônia,18.79
+2019,14,Roraima,16.66
+2019,42,Santa Catarina,8.36
+2019,28,Sergipe,14.13
+2019,35,São Paulo,9.01
+2019,17,Tocantins,14.49
+2020,12,Acre,14.81
+2020,27,Alagoas,15.56
+2020,16,Amapá,22.41
+2020,13,Amazonas,16.26
+2020,29,Bahia,14.89
+2020,23,Ceará,12.31
+2020,53,Distrito Federal,9.71
+2020,32,Espírito Santo,7.52
+2020,52,Goiás,13.41
+2020,21,Maranhão,17.81
+2020,51,Mato Grosso,15.4
+2020,50,Mato Grosso do Sul,12.5
+2020,31,Minas Gerais,9.18
+2020,41,Paraná,7.93
+2020,25,Paraíba,13.47
+2020,15,Pará,14.77
+2020,26,Pernambuco,11.07
+2020,22,Piauí,16.98
+2020,24,Rio Grande do Norte,12.68
+2020,43,Rio Grande do Sul,8.62
+2020,33,Rio de Janeiro,10.09
+2020,11,Rondônia,18.43
+2020,14,Roraima,16.49
+2020,42,Santa Catarina,8.11
+2020,28,Sergipe,13.58
+2020,35,São Paulo,8.77
+2020,17,Tocantins,14.11
+2021,12,Acre,14.4
+2021,27,Alagoas,14.84
+2021,16,Amapá,22.21
+2021,13,Amazonas,15.85
+2021,29,Bahia,14.42
+2021,23,Ceará,11.91
+2021,53,Distrito Federal,9.53
+2021,32,Espírito Santo,7.28
+2021,52,Goiás,13.07
+2021,21,Maranhão,17.1
+2021,51,Mato Grosso,15.05
+2021,50,Mato Grosso do Sul,12.17
+2021,31,Minas Gerais,8.82
+2021,41,Paraná,7.63
+2021,25,Paraíba,12.96
+2021,15,Pará,14.39
+2021,26,Pernambuco,10.82
+2021,22,Piauí,16.51
+2021,24,Rio Grande do Norte,12.34
+2021,43,Rio Grande do Sul,8.39
+2021,33,Rio de Janeiro,9.78
+2021,11,Rondônia,18.08
+2021,14,Roraima,16.32
+2021,42,Santa Catarina,7.87
+2021,28,Sergipe,13.08
+2021,35,São Paulo,8.53
+2021,17,Tocantins,13.75
+2022,12,Acre,14.02
+2022,27,Alagoas,14.22
+2022,16,Amapá,22.01
+2022,13,Amazonas,15.46
+2022,29,Bahia,13.98
+2022,23,Ceará,11.56
+2022,53,Distrito Federal,9.35
+2022,32,Espírito Santo,7.06
+2022,52,Goiás,12.74
+2022,21,Maranhão,16.45
+2022,51,Mato Grosso,14.73
+2022,50,Mato Grosso do Sul,11.85
+2022,31,Minas Gerais,8.5
+2022,41,Paraná,7.35
+2022,25,Paraíba,12.51
+2022,15,Pará,14.04
+2022,26,Pernambuco,10.62
+2022,22,Piauí,16.07
+2022,24,Rio Grande do Norte,12.05
+2022,43,Rio Grande do Sul,8.17
+2022,33,Rio de Janeiro,9.47
+2022,11,Rondônia,17.74
+2022,14,Roraima,16.15
+2022,42,Santa Catarina,7.63
+2022,28,Sergipe,12.62
+2022,35,São Paulo,8.31
+2022,17,Tocantins,13.41
+2023,12,Acre,13.69
+2023,27,Alagoas,13.67
+2023,16,Amapá,21.81
+2023,13,Amazonas,15.11
+2023,29,Bahia,13.57
+2023,23,Ceará,11.24
+2023,53,Distrito Federal,9.17
+2023,32,Espírito Santo,6.87
+2023,52,Goiás,12.42
+2023,21,Maranhão,15.85
+2023,51,Mato Grosso,14.4
+2023,50,Mato Grosso do Sul,11.55
+2023,31,Minas Gerais,8.19
+2023,41,Paraná,7.08
+2023,25,Paraíba,12.1
+2023,15,Pará,13.71
+2023,26,Pernambuco,10.45
+2023,22,Piauí,15.66
+2023,24,Rio Grande do Norte,11.79
+2023,43,Rio Grande do Sul,7.96
+2023,33,Rio de Janeiro,9.18
+2023,11,Rondônia,17.42
+2023,14,Roraima,15.98
+2023,42,Santa Catarina,7.42
+2023,28,Sergipe,12.21
+2023,35,São Paulo,8.09
+2023,17,Tocantins,13.09

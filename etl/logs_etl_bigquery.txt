@@ -1,0 +1,77 @@
+==============================================================================
+extras_saude — sim_sinasc_extras.py — OK — 18s
+==============================================================================
+--- saída padrão ---
+
+Colunas do SINASC com 'consult' ou 'natal':
+  inicio_pre_natal                         STRING     Mês de gestação em que iniciou o pré‐natal
+  pre_natal                                INTEGER    Número de consultas pré‐natal por semana de gestação
+  pre_natal_agr                            STRING     Número de consultas de pré‐natal agrupada
+  classificacao_pre_natal                  STRING     Códigos de classificação de adequação ao pré natal, gerado pelo sistema
+[INFO] SINASC valores de pre_natal_agr: estimativa de 0.0 GB a processar (limite: 100 GB)
+
+Valores de 'pre_natal_agr' em 2019:
+valor       n
+    4 2063669
+    3  577170
+    2  152483
+    1   43406
+    9   12360
+ None      58
+[INFO] Pré-natal: pre_natal_agr (faixas; código 4 = 7 ou mais consultas)
+[INFO] SIM: trânsito, mulheres, maternas: estimativa de 1.0 GB a processar (limite: 100 GB)
+[INFO] SINASC: nascidos vivos e perfil: estimativa de 2.2 GB a processar (limite: 100 GB)
+
+Série nacional (conferir ordem de grandeza; em 2019 a RMM publicada pelo Ministério da Saúde é de cerca de 55, e a de cesáreas fica perto de 57%):
+      nascidos_mil  RMM_100mil  %mae<20  %prematuros  cobertura_gestacao_%  %baixo_peso  %cesareas  %prenatal_7+  cobertura_prenatal_%  obitos_transito  obitos_mulheres_agressao
+ano                                                                                                                                                                              
+2004        3027.0        52.6     21.9          NaN                   0.0          8.2       41.8          52.9                  98.0            35105                      3830
+2005        3035.0        52.0     21.8          NaN                   0.0          8.1       43.3          53.6                  98.0            35994                      3884
+2006        2945.0        53.0     21.5          NaN                   0.0          8.2       45.1          55.4                  98.0            36367                      4022
+2007        2891.0        52.7     21.1          NaN                   0.0          8.2       46.6          56.6                  99.0            37407                      3772
+2008        2935.0        54.7     20.4          NaN                   0.0          8.3       48.4          57.7                  99.0            38273                      4023
+2009        2882.0        63.1     19.9          NaN                   0.0          8.4       50.1          58.5                  99.0            37594                      4260
+2010        2862.0        58.0     19.3         11.6                   2.0          8.4       52.3          61.1                  99.0            42844                      4465
+2011        2913.0        53.7     19.3         12.3                  54.0          8.5       53.9          61.8                  99.0            43256                      4512
+2012        2906.0        53.0     19.3         12.6                  92.0          8.5       55.7          62.4                  99.0            44812                      4719
+2013        2904.0        56.6     19.3         12.0                  95.0          8.5       56.7          63.1                  99.0            42266                      4762
+2014        2979.0        57.2     18.9         11.5                  97.0          8.4       57.1          65.1                  99.0            43780                      4832
+2015        3018.0        56.6     18.1         11.1                  97.0          8.4       55.5          66.9                  99.0            38651                      4616
+2016        2858.0        57.8     17.5         11.3                  98.0          8.5       55.4          68.1                  99.0            37345                      4635
+2017        2924.0        58.1     16.5         11.1                  98.0          8.5       55.7          69.6                 100.0            35375                      4928
+2018        2945.0        55.7     15.5         11.2                  99.0          8.5       56.0          71.1                 100.0            32655                      4512
+2019        2849.0        54.8     14.7         11.2                  99.0          8.7       56.3          72.7                 100.0            31945                      3728
+2020        2730.0        72.0     14.0         11.5                  99.0          8.6       57.3          71.4                  99.0            32716                      3822
+2021        2677.0       113.1     13.6         11.5                  99.0          8.9       57.0          73.5                  99.0            33813                      3844
+2022        2562.0        53.5     12.3         12.0                  99.0          9.4       58.1          75.2                  99.0            33894                      3788
+2023        2538.0        52.2     12.0         12.1                  99.0          9.5       59.6          77.5                 100.0            34881                      3887
+[OK] 540 linhas salvas em C:\Users\abandeir\OneDrive - NTT DATA EMEAL\Desktop Augusto\PRSNL\Entendendo o Brasil\plataforma-indicadores-br\data\seguranca_extras_uf.csv
+[OK] 540 linhas salvas em C:\Users\abandeir\OneDrive - NTT DATA EMEAL\Desktop Augusto\PRSNL\Entendendo o Brasil\plataforma-indicadores-br\data\saude_materno_infantil_uf.csv
+--- avisos/erros (stderr) ---
+C:\Users\abandeir\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\google\api_core\_python_version_support.py:223: FutureWarning: You are using a non-supported Python version (3.10.11). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+C:\Users\abandeir\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\google\cloud\bigquery\table.py:2082: UserWarning: BigQuery Storage module not found, fetch data with the REST endpoint instead.
+  warnings.warn(
+C:\Users\abandeir\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\google\cloud\bigquery\table.py:2082: UserWarning: BigQuery Storage module not found, fetch data with the REST endpoint instead.
+  warnings.warn(
+
+[AVISO] 289 UF-ano com mais de 20% das mortes violentas de mulheres de intenção indeterminada (a taxa de agressão tende a estar subestimada). Mais altas:
+   2019 RJ: 82.8%
+   2022 RJ: 75.8%
+   2022 SP: 74.3%
+   2023 SP: 74.3%
+   2021 SP: 73.8%
+   2021 RJ: 72.8%
+   2020 RJ: 72.0%
+   2004 RN: 70.0%
+[AVISO] 2004: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2005: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2006: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2007: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2008: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2009: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2010: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+[AVISO] 2011: semana de gestação informada em menos de 90% dos nascimentos; % de prematuros pouco confiável nesse ano.
+
+RESUMO
+  extras_saude: OK (18s)

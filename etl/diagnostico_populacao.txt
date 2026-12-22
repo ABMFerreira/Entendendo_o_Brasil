@@ -1,0 +1,63 @@
+DIAGNÓSTICO DE POPULAÇÃO / PIB — anos alvo: 2007, 2010, 2022, 2023
+
+--- Tabela 5938 (PIB) ---
+  nome: Produto interno bruto a preços correntes, impostos, líquidos de subsídios, sobre produtos a preços correntes e valor adicionado bruto a preços correntes total e por atividade econômica, e respectivas participações - Referência 2010
+  períodos: 2002 a 2023 (22 anos)
+  anos alvo presentes: [2007, 2010, 2022, 2023] | ausentes: []
+
+--- Tabela 6579 ---
+  nome: População residente estimada
+  níveis territoriais: ['N1', 'N2', 'N6', 'N3']
+  períodos: 2001 a 2026 (22 anos)
+  anos alvo presentes: [] | ausentes: [2007, 2010, 2022, 2023]
+  variável usada: 9324 - População residente estimada
+
+--- Tabela 200 ---
+  nome: População residente, por sexo, situação e grupos de idade - Amostra - Características Gerais da População
+  níveis territoriais: ['N15', 'N1', 'N2', 'N8', 'N9', 'N6', 'N14', 'N7', 'N13', 'N3']
+  períodos: 1970 a 2010 (5 anos)
+  anos alvo presentes: [2010] | ausentes: [2007, 2022, 2023]
+  variável usada: 93 - População residente
+  2010: 27 UFs, soma 190,755,799 | referência 190,755,799 | diferença +0
+
+--- Tabela 202 ---
+  nome: População residente, por sexo e situação do domicílio
+  níveis territoriais: ['N15', 'N102', 'N1', 'N10', 'N2', 'N8', 'N9', 'N6', 'N14', 'N7', 'N13', 'N11', 'N3']
+  períodos: 1970 a 2010 (5 anos)
+  anos alvo presentes: [2010] | ausentes: [2007, 2022, 2023]
+  variável usada: 93 - População residente
+  2010: 27 UFs, soma 190,755,799 | referência 190,755,799 | diferença +0
+
+--- Tabela 793 ---
+  nome: População residente
+  níveis territoriais: ['N1', 'N2', 'N8', 'N9', 'N6', 'N3']
+  períodos: 2007 a 2007 (1 anos)
+  anos alvo presentes: [2007] | ausentes: [2010, 2022, 2023]
+  variável usada: 93 - População residente
+  2007: 27 UFs, soma 183,987,291
+
+--- Tabela 9514 ---
+  nome: População residente, por sexo, idade e forma de declaração da idade
+  níveis territoriais: ['N1', 'N2', 'N6', 'N3']
+  períodos: 2022 a 2022 (1 anos)
+  anos alvo presentes: [2022] | ausentes: [2007, 2010, 2023]
+  variável usada: 93 - População residente
+  2022: 27 UFs, soma 203,080,756 | referência 203,080,756 | diferença +0
+
+--- Tabela 7358 ---
+  nome: População, por sexo e idade
+  níveis territoriais: ['N1', 'N2', 'N3']
+  períodos: 2018 a 2018 (1 anos)
+  anos alvo presentes: [] | ausentes: [2007, 2010, 2022, 2023]
+  variável usada: 606 - População
+
+--- Outras tabelas encontradas por palavra-chave ---
+
+  busca: projeç + população
+    7360 | Projeção da População | Indicadores implícitos na projeção da população
+
+  busca: estimativa + população
+    (nada encontrado)
+
+  busca: população + residente + unidades da federação
+    (nada encontrado)

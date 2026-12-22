@@ -1,0 +1,27 @@
+SGS 433 (IPCA mensal): 288 observações, 2002-01 a 2025-12
+SGS 4390 (Selic acumulada no mês): 288 observações, 2002-01 a 2025-12
+SGS 432 (Meta Selic): 8766 observações, 2002-01 a 2025-12
+SGS 13762 (DBGG % PIB): 229 observações, 2006-12 a 2025-12
+SGS 4513 (DLSP % PIB): 288 observações, 2002-01 a 2025-12
+
+Resumo por indicador:
+  dbgg_pib               2006-2025  (20 anos)  último: 78.16
+  dlsp_pib               2002-2025  (24 anos)  último: 64.84
+  ipca_anual             2002-2025  (24 anos)  último: 4.26
+  selic_acumulada_ano    2002-2025  (24 anos)  último: 14.33
+  selic_meta_fim_ano     2002-2025  (24 anos)  último: 15.00
+  selic_real_ex_post     2002-2025  (24 anos)  último: 9.66
+
+Conferência com valores publicados (aprox.):
+  ipca_anual             2019: calculado 4.31 | referência 4.31
+  ipca_anual             2020: calculado 4.52 | referência 4.52
+  ipca_anual             2021: calculado 10.06 | referência 10.06
+  ipca_anual             2022: calculado 5.78 | referência 5.79
+  ipca_anual             2023: calculado 4.62 | referência 4.62
+  ipca_anual             2024: calculado 4.83 | referência 4.83
+  selic_acumulada_ano    2019: calculado 5.95 | referência 5.96
+  selic_acumulada_ano    2020: calculado 2.75 | referência 2.76
+  selic_acumulada_ano    2021: calculado 4.44 | referência 4.42
+  selic_acumulada_ano    2022: calculado 12.38 | referência 12.39
+  selic_acumulada_ano    2023: calculado 13.03 | referência 13.04
+  selic_acumulada_ano    2024: calculado 10.89 | referência 10.88
